@@ -2,9 +2,9 @@
 
 GPU inference on Kubernetes: one GPU node running k3s, the NVIDIA GPU Operator, vLLM serving Qwen/Qwen2.5-7B-Instruct, Prometheus and Grafana monitoring, and KEDA autoscaling.
 
-The step-by-step guide this repo follows is in [docs/gpu-inference-on-kubernetes-guide.md](docs/gpu-inference-on-kubernetes-guide.md).
+The step-by-step guide this repo follows is in [docs/gpu-inference-on-kubernetes-guide.md](docs/gpu-inference-on-kubernetes-guide.md). A running log of the commands and fixes for a MacBook is in [docs/runbook-macos.md](docs/runbook-macos.md).
 
-The guide was written from general knowledge of these tools and not tested against a live cluster, so expect small flag or metric-name differences. Check each tool's docs if a command fails.
+The guide was written from general knowledge of these tools and has since been run once, on a single RTX 3090. Expect flag or metric-name differences between versions; the runbook records the ones found.
 
 ## Requirements
 
@@ -52,10 +52,36 @@ bench/results.md                  rate vs latency vs cost per 1M tokens
 6. Run the load test (Step 9) and record results in `bench/results.md`.
 7. Install KEDA (Step 10), then `kubectl apply -f k8s/vllm-scaledobject.yaml`.
 
+## Screenshots
+
+From the Grafana dashboard in [observability/dashboards/vllm-overview.json](observability/dashboards/vllm-overview.json), covering the load tests of 12 December 2026.
+
+### Queue and KV cache
+
+![Requests running and waiting, and KV cache used](docs/images/dashboard-capacity.png)
+
+With 600 long requests, about 75 ran at once, up to about 500 waited, and the KV cache was full.
+
+### GPU
+
+![GPU busy, memory, temperature and power](docs/images/dashboard-gpu.png)
+
+Under load the GPU reached 100% busy, about 350 W and 75 °C. The Xid panel shows no data.
+
+### Tokens per second
+
+![Input and output tokens per second](docs/images/dashboard-tokens.png)
+
+### Autoscaling on one GPU
+
+KEDA asked for a second vLLM pod, and the scheduler could not place it:
+
+![Terminal output: one vLLM pod Running, a second Pending with FailedScheduling, insufficient nvidia.com/gpu](docs/images/terminal-pending.png)
+
 ## Cost control
 
 GPU billing runs while the instance exists. Before you destroy it, push this repo, export Grafana dashboards to `observability/dashboards/` and save benchmark screenshots. Delete the instance (not just stop it) so storage billing ends too.
 
 ## Findings
 
-Add architecture notes and benchmark conclusions here once you have results.
+One RTX 3090 serving Qwen2.5-7B-Instruct kept up with 4 requests per second (512 tokens in, 128 out) at about $0.22 per million generated tokens, and fell behind at 8. Details and limits in [bench/results.md](bench/results.md). Under a longer queue, KEDA asked for a second pod; with one GPU it stayed `Pending`.

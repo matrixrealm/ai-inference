@@ -1,11 +1,13 @@
+# Tells Prometheus to collect vLLM's numbers.
+# Apply after installing kube-prometheus-stack, which adds this object type.
 apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
   name: vllm
 spec:
   selector:
-    matchLabels: {app: vllm}
+    matchLabels: {app: vllm}   # watch the Service that has this label
   endpoints:
-  - port: http
-    path: /metrics
-    interval: 15s
+  - port: http                 # the Service port with this name (8000)
+    path: /metrics             # where vLLM publishes its numbers
+    interval: 15s              # read them every 15 seconds

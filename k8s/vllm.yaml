@@ -1,65 +1,74 @@
+# The model server, in three objects: a disk, the server itself and a stable
+# address for it. Apply with: kubectl apply -f k8s/vllm.yaml
+
+# ---- 1. Disk for the downloaded model ----------------------------------------
 apiVersion: v1
-kind: PersistentVolumeClaim
+kind: PersistentVolumeClaim        # "please give me a disk"
 metadata:
-  name: hf-cache
+  name: hf-cache                   # the Deployment below asks for it by this name
 spec:
-  accessModes: [ReadWriteOnce]
+  accessModes: [ReadWriteOnce]     # one machine at a time can write to it
   resources:
     requests:
-      storage: 60Gi
+      storage: 60Gi                # the model is about 15 GB; the rest is headroom
 ---
+# ---- 2. The vLLM server ------------------------------------------------------
 apiVersion: apps/v1
-kind: Deployment
+kind: Deployment                   # keeps the wanted number of pods running
 metadata:
   name: vllm
   labels: {app: vllm}
 spec:
-  replicas: 1
-  strategy: {type: Recreate}
+  replicas: 1                      # one copy to start with; KEDA can change this
+  strategy: {type: Recreate}       # stop the old pod first: there is only one GPU
   selector:
-    matchLabels: {app: vllm}
-  template:
+    matchLabels: {app: vllm}       # which pods belong to this Deployment
+  template:                        # the recipe for each pod
     metadata:
-      labels: {app: vllm}
+      labels: {app: vllm}          # must match the selector above
     spec:
-      runtimeClassName: nvidia
+      # The Service below is named "vllm", so Kubernetes would inject
+      # VLLM_PORT=tcp://<ip>:8000 and vLLM would crash reading it.
+      enableServiceLinks: false
+      runtimeClassName: nvidia     # start the container with the GPU runtime
       containers:
       - name: vllm
         # Pin to a specific release tag from the vLLM releases page once it works,
         # so benchmarks stay reproducible.
-        image: vllm/vllm-openai:latest
+        image: vllm/vllm-openai:latest   # "openai" = same API format as OpenAI
         args:
-        - --model=Qwen/Qwen2.5-7B-Instruct
-        - --max-model-len=8192
-        - --gpu-memory-utilization=0.90
-        - --enable-prefix-caching
+        - --model=Qwen/Qwen2.5-7B-Instruct     # Hugging Face model ID
+        - --max-model-len=8192                 # longest prompt plus answer, in tokens
+        - --gpu-memory-utilization=0.90        # share of GPU memory vLLM may take
+        - --enable-prefix-caching              # reuse work for identical opening text
         ports:
-        - {name: http, containerPort: 8000}
+        - {name: http, containerPort: 8000}    # API, /health and /metrics
         resources:
           limits:
-            nvidia.com/gpu: 1
+            nvidia.com/gpu: 1      # one whole GPU, reserved for this pod
         volumeMounts:
-        - {name: cache, mountPath: /root/.cache/huggingface}
-        - {name: shm, mountPath: /dev/shm}
-        startupProbe:
+        - {name: cache, mountPath: /root/.cache/huggingface}   # model downloads land here
+        - {name: shm, mountPath: /dev/shm}                     # shared memory
+        startupProbe:              # "has it finished starting?"
           httpGet: {path: /health, port: 8000}
-          periodSeconds: 10
-          failureThreshold: 90
-        readinessProbe:
+          periodSeconds: 10        # ask every 10 seconds
+          failureThreshold: 90     # give up after 90 tries, about 15 minutes
+        readinessProbe:            # "can it take requests now?" If not, send none
           httpGet: {path: /health, port: 8000}
           periodSeconds: 10
       volumes:
       - name: cache
-        persistentVolumeClaim: {claimName: hf-cache}
+        persistentVolumeClaim: {claimName: hf-cache}   # the disk from part 1
       - name: shm
-        emptyDir: {medium: Memory, sizeLimit: 2Gi}
+        emptyDir: {medium: Memory, sizeLimit: 2Gi}     # RAM-backed, up to 2 GB
 ---
+# ---- 3. A stable address -----------------------------------------------------
 apiVersion: v1
-kind: Service
+kind: Service                      # pods come and go; this name stays
 metadata:
-  name: vllm
-  labels: {app: vllm}
+  name: vllm                       # inside the cluster: http://vllm:8000
+  labels: {app: vllm}              # the ServiceMonitor finds the Service by this
 spec:
-  selector: {app: vllm}
+  selector: {app: vllm}            # send traffic to pods with this label
   ports:
-  - {name: http, port: 8000, targetPort: 8000}
+  - {name: http, port: 8000, targetPort: 8000}   # Service port -> pod port

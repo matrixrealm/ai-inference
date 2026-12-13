@@ -1,16 +1,18 @@
+# The autoscaling rule: add a vLLM pod when requests queue up.
+# Apply after installing KEDA. KEDA creates an ordinary HPA from this.
 apiVersion: keda.sh/v1alpha1
 kind: ScaledObject
 metadata:
-  name: vllm
+  name: vllm                 # the HPA it creates is called keda-hpa-vllm
 spec:
   scaleTargetRef:
-    name: vllm
-  minReplicaCount: 1
-  maxReplicaCount: 2
-  cooldownPeriod: 300
+    name: vllm               # the Deployment to grow and shrink
+  minReplicaCount: 1         # never fewer than this
+  maxReplicaCount: 2         # never more than this
+  cooldownPeriod: 300        # seconds of quiet before scaling to ZERO; unused while min is 1
   triggers:
-  - type: prometheus
+  - type: prometheus         # decide using a Prometheus query
     metadata:
-      serverAddress: http://monitoring-kube-prometheus-prometheus.monitoring.svc:9090
-      query: sum(vllm:num_requests_waiting)
-      threshold: "5"
+      serverAddress: http://monitoring-kube-prometheus-prometheus.monitoring.svc:9090   # Prometheus inside the cluster
+      query: sum(vllm:num_requests_waiting)   # requests standing in line, all pods
+      threshold: "5"         # aim for at most 5 waiting per pod

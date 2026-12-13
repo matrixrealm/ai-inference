@@ -177,6 +177,8 @@ spec:
     metadata:
       labels: {app: vllm}
     spec:
+      # A Service named "vllm" would otherwise inject VLLM_PORT and crash vLLM.
+      enableServiceLinks: false
       runtimeClassName: nvidia
       containers:
       - name: vllm
