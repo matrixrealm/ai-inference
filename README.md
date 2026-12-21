@@ -1,10 +1,62 @@
+<div align="center">
+
+<img src="docs/images/logo.svg" alt="ai-inference logo: a GPU chip with a lightning bolt" width="120">
+
 # ai-inference
 
-GPU inference on Kubernetes: one GPU node running k3s, the NVIDIA GPU Operator, vLLM serving Qwen/Qwen2.5-7B-Instruct, Prometheus and Grafana monitoring, and KEDA autoscaling.
+**Serve an LLM on Kubernetes with one GPU. Monitor it, benchmark it, autoscale it, and know what it costs.**
 
-The step-by-step guide this repo follows is in [docs/gpu-inference-on-kubernetes-guide.md](docs/gpu-inference-on-kubernetes-guide.md). A running log of the commands and fixes for a MacBook is in [docs/runbook-macos.md](docs/runbook-macos.md).
+[![Last commit](https://img.shields.io/github/last-commit/matrixrealm/ai-inference?style=flat)](https://github.com/matrixrealm/ai-inference/commits/main)
+[![Stars](https://img.shields.io/github/stars/matrixrealm/ai-inference?style=flat)](https://github.com/matrixrealm/ai-inference/stargazers)
+[![Issues](https://img.shields.io/github/issues/matrixrealm/ai-inference?style=flat)](https://github.com/matrixrealm/ai-inference/issues)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-k3s-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![vLLM](https://img.shields.io/badge/serving-vLLM-0D9488?style=flat)
+![GPU](https://img.shields.io/badge/GPU-RTX%203090-76B900?style=flat&logo=nvidia&logoColor=white)
+![Monitoring](https://img.shields.io/badge/monitoring-Prometheus%20%2B%20Grafana-E6522C?style=flat&logo=prometheus&logoColor=white)
 
-The guide was written from general knowledge of these tools and has since been run once, on a single RTX 3090. Expect flag or metric-name differences between versions; the runbook records the ones found.
+[Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Screenshots](#screenshots) · [Docs](#documentation) · [Contributing](#contributing)
+
+<img src="docs/images/banner.png" alt="ai-inference: k3s, vLLM, NVIDIA GPU Operator, Prometheus and Grafana, and KEDA" width="900">
+
+</div>
+
+---
+
+## What is this?
+
+A working, tested recipe for running an open LLM (Qwen2.5-7B-Instruct) on a rented GPU. You get a single-node Kubernetes cluster, the model behind an OpenAI-compatible API, a dashboard that shows what the server and the GPU are doing, a load test that turns into a cost per million tokens, and an autoscaler that reacts to the request queue.
+
+It started from a step-by-step guide and was then run end to end on one RTX 3090. Every command, fix and surprise from that run is written down, so you can repeat it without the dead ends.
+
+> [!NOTE]
+> Versions move quickly. The [runbook](docs/runbook-macos.md) lists the flag and metric-name differences found on the run date (12 December 2026).
+
+## Highlights
+
+- **One script for the base.** `setup.sh` checks the driver, installs k3s, Helm and the NVIDIA GPU Operator.
+- **A real model server.** vLLM with prefix caching, health probes and a persistent model cache.
+- **A dashboard you can import.** 25 panels in five sections: user experience, capacity, tokens and cost, GPU health, Kubernetes and machine.
+- **Numbers, not guesses.** Rate versus latency versus cost per million tokens, measured with `vllm bench serve`.
+- **Autoscaling on the right signal.** KEDA scales on queue depth, not CPU.
+- **Honest limits.** One GPU means a second pod stays `Pending`. That is shown, not hidden.
+- **Written for beginners.** The manifests are commented line by line.
+
+## Architecture
+
+![Client to Service to vLLM pod to GPU; Prometheus collects vLLM and GPU metrics; Grafana shows them; KEDA reads queue depth and adds pods](docs/images/architecture.png)
+
+## Results
+
+Measured on one RTX 3090 (24 GB) at $0.378 per hour, 200 requests per run, 512 tokens in and 128 out.
+
+| Request rate | Generated tokens/s | First token P99 | Inter-token latency | Cost per 1M tokens |
+| --- | --- | --- | --- | --- |
+| 2 per s | 248 | 0.41 s | 26 ms | $0.42 |
+| **4 per s** | **483** | **0.65 s** | **38 ms** | **$0.22** |
+| 8 per s | 706 | 7.91 s | 144 ms | $0.15 |
+| 16 per s | 752 | 18.34 s | 142 ms | $0.14 |
+
+**Safe capacity is about 4 requests per second.** At 8 the server falls behind and the wait for a first token jumps. Details and limits: [bench/results.md](bench/results.md).
 
 ## Requirements
 
@@ -12,18 +64,7 @@ The guide was written from general knowledge of these tools and has since been r
 - An SSH key pair on your laptop.
 - Qwen2.5-7B-Instruct is open and needs no Hugging Face token. Gated models such as Llama need a token.
 
-## Layout
-
-```
-setup.sh                          steps 2-4: driver check, k3s, Helm, GPU Operator
-k8s/vllm.yaml                     PVC, Deployment and Service for vLLM
-k8s/vllm-servicemonitor.yaml      Prometheus scrape config for vLLM
-k8s/vllm-scaledobject.yaml        KEDA autoscaling on queue depth
-observability/dashboards/         exported Grafana dashboard JSON
-bench/results.md                  rate vs latency vs cost per 1M tokens
-```
-
-## How to run
+## Quick start
 
 1. Rent the VM and SSH in (guide Step 1), then copy this repo onto it.
 2. Run `bash setup.sh`. If it installs a driver it reboots; reconnect and run it again.
@@ -49,34 +90,65 @@ bench/results.md                  rate vs latency vs cost per 1M tokens
    kubectl apply -f k8s/vllm-servicemonitor.yaml
    ```
 
-6. Run the load test (Step 9) and record results in `bench/results.md`.
-7. Install KEDA (Step 10), then `kubectl apply -f k8s/vllm-scaledobject.yaml`.
+6. Import `observability/dashboards/vllm-overview.json` into Grafana.
+7. Run the load test (Step 9) and record results in `bench/results.md`.
+8. Install KEDA (Step 10), then `kubectl apply -f k8s/vllm-scaledobject.yaml`.
+
+## Layout
+
+```
+setup.sh                          steps 2-4: driver check, k3s, Helm, GPU Operator
+k8s/vllm.yaml                     PVC, Deployment and Service for vLLM
+k8s/vllm-servicemonitor.yaml      Prometheus scrape config for vLLM
+k8s/vllm-scaledobject.yaml        KEDA autoscaling on queue depth
+observability/dashboards/         exported Grafana dashboard JSON
+bench/results.md                  rate vs latency vs cost per 1M tokens
+docs/                             the guide, the runbook and images
+```
 
 ## Screenshots
 
-From the Grafana dashboard in [observability/dashboards/vllm-overview.json](observability/dashboards/vllm-overview.json), covering the load tests of 12 December 2026.
+From the Grafana dashboard, covering the load tests of 12 December 2026.
 
-### Queue and KV cache
+<details open>
+<summary><b>Queue and KV cache</b></summary>
 
 ![Requests running and waiting, and KV cache used](docs/images/dashboard-capacity.png)
 
 With 600 long requests, about 75 ran at once, up to about 500 waited, and the KV cache was full.
 
-### GPU
+</details>
+
+<details>
+<summary><b>GPU</b></summary>
 
 ![GPU busy, memory, temperature and power](docs/images/dashboard-gpu.png)
 
 Under load the GPU reached 100% busy, about 350 W and 75 °C. The Xid panel shows no data.
 
-### Tokens per second
+</details>
+
+<details>
+<summary><b>Tokens per second</b></summary>
 
 ![Input and output tokens per second](docs/images/dashboard-tokens.png)
 
-### Autoscaling on one GPU
+</details>
+
+<details>
+<summary><b>Autoscaling on one GPU</b></summary>
 
 KEDA asked for a second vLLM pod, and the scheduler could not place it:
 
 ![Terminal output: one vLLM pod Running, a second Pending with FailedScheduling, insufficient nvidia.com/gpu](docs/images/terminal-pending.png)
+
+</details>
+
+## Documentation
+
+- [Step-by-step guide](docs/gpu-inference-on-kubernetes-guide.md): the original plan, from renting the VM to shutting it down.
+- [macOS runbook](docs/runbook-macos.md): the commands you type on a MacBook, with the problems hit and how each was fixed.
+- [Benchmark results](bench/results.md): the table above, with limits.
 
 ## Cost control
 
@@ -84,4 +156,20 @@ GPU billing runs while the instance exists. Before you destroy it, push this rep
 
 ## Findings
 
-One RTX 3090 serving Qwen2.5-7B-Instruct kept up with 4 requests per second (512 tokens in, 128 out) at about $0.22 per million generated tokens, and fell behind at 8. Details and limits in [bench/results.md](bench/results.md). Under a longer queue, KEDA asked for a second pod; with one GPU it stayed `Pending`.
+One RTX 3090 serving Qwen2.5-7B-Instruct kept up with 4 requests per second (512 tokens in, 128 out) at about $0.22 per million generated tokens, and fell behind at 8. Under a longer queue, KEDA asked for a second pod; with one GPU it stayed `Pending`.
+
+Known limits: one short run per rate, the load tester ran inside the server's pod (no network delay), and the vLLM image was not pinned to a version.
+
+## Contributing
+
+Corrections and improvements are welcome, especially for Linux and Windows laptops, other GPUs, and newer tool versions. Open an issue describing what you tried, or send a pull request with the commands and the fix.
+
+## Acknowledgements
+
+Built on [k3s](https://k3s.io), [vLLM](https://github.com/vllm-project/vllm), the [NVIDIA GPU Operator](https://github.com/NVIDIA/gpu-operator), [Prometheus](https://prometheus.io), [Grafana](https://grafana.com) and [KEDA](https://keda.sh), with the model [Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct).
+
+## Star history
+
+<a href="https://star-history.com/#matrixrealm/ai-inference&Date">
+  <img src="https://api.star-history.com/svg?repos=matrixrealm/ai-inference&type=Date" alt="Star history chart" width="600">
+</a>

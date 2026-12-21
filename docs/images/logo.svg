@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="ai-inference logo: a GPU chip with a lightning bolt">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+    <path d="M44 14v14M64 14v14M84 14v14M44 100v14M64 100v14M84 100v14M14 44h14M14 64h14M14 84h14M100 44h14M100 64h14M100 84h14"/>
+  </g>
+  <rect x="28" y="28" width="72" height="72" rx="12" fill="#0F172A" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M70 38 50 68h13l-5 22 22-32H66z" fill="#FBBF24"/>
+</svg>
