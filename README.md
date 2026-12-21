@@ -167,9 +167,3 @@ Corrections and improvements are welcome, especially for Linux and Windows lapto
 ## Acknowledgements
 
 Built on [k3s](https://k3s.io), [vLLM](https://github.com/vllm-project/vllm), the [NVIDIA GPU Operator](https://github.com/NVIDIA/gpu-operator), [Prometheus](https://prometheus.io), [Grafana](https://grafana.com) and [KEDA](https://keda.sh), with the model [Qwen2.5-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-7B-Instruct).
-
-## Star history
-
-<a href="https://star-history.com/#matrixrealm/ai-inference&Date">
-  <img src="https://api.star-history.com/svg?repos=matrixrealm/ai-inference&type=Date" alt="Star history chart" width="600">
-</a>
