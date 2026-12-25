@@ -1,0 +1,68 @@
+# LiteLLM proxy: sends requests to the original model and, when that one refuses,
+# resends them to the AWQ model. No GPU needed.
+# No password is set, so keep it inside the cluster (ClusterIP only).
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: litellm-config
+data:
+  config.yaml: |
+    model_list:
+      - model_name: qwen                 # what clients ask for
+        litellm_params:
+          model: hosted_vllm/Qwen/Qwen2.5-7B-Instruct
+          api_base: http://vllm:8000/v1
+        model_info: {id: original}
+      - model_name: qwen-awq             # used only as the fallback
+        litellm_params:
+          model: hosted_vllm/Qwen/Qwen2.5-7B-Instruct-AWQ
+          api_base: http://vllm-awq:8000/v1
+        model_info: {id: awq}
+    router_settings:
+      num_retries: 0                     # go straight to AWQ
+      disable_cooldowns: true            # try the original for every request
+      fallbacks: [{"qwen": ["qwen-awq"]}]
+    litellm_settings:
+      request_timeout: 900               # a slow queued answer is not a failure
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: litellm
+  labels: {app: litellm}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: litellm}
+  template:
+    metadata:
+      labels: {app: litellm}
+    spec:
+      # A Service named "litellm" would otherwise inject LITELLM_* variables.
+      enableServiceLinks: false
+      containers:
+      - name: litellm
+        # Pinned. Check https://github.com/BerriAI/litellm/security/advisories
+        # before changing it.
+        image: ghcr.io/berriai/litellm:v1.115.1
+        args: ["--config", "/etc/litellm/config.yaml", "--port", "4000", "--num_workers", "4"]
+        ports:
+        - {name: http, containerPort: 4000}
+        volumeMounts:
+        - {name: config, mountPath: /etc/litellm}
+        readinessProbe:
+          httpGet: {path: /health/liveliness, port: 4000}
+          periodSeconds: 5
+      volumes:
+      - name: config
+        configMap: {name: litellm-config}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: litellm
+  labels: {app: litellm}
+spec:
+  selector: {app: litellm}
+  ports:
+  - {name: http, port: 4000, targetPort: 4000}

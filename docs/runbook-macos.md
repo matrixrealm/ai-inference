@@ -337,6 +337,53 @@ What to compare:
 
 The answers are forced to the full 256 tokens (`--ignore-eos`) so both models do the same work. These numbers are therefore not directly comparable with the Step 10 run. The test also does not check answer quality, so the compressed model being faster does not show it is as good.
 
+### Step 12. Answer quality: original against AWQ (VM)
+Status: Script written and tried against a stand-in server on a laptop (2026-12-25), not yet run with a model.
+
+`bench/quality-test.py` sends your own prompts to whichever model is running and puts two models' answers side by side. Edit `bench/quality-prompts.jsonl` first: the prompts in it are only examples. `must_contain` is a rough automatic check, so read the answers too.
+
+With the original model running and the port-forward from Step 7:
+
+```bash
+python3 bench/quality-test.py ask
+```
+
+Switch to AWQ, wait for the pod to show `1/1 Running`, restart the port-forward and ask again:
+
+```bash
+sed -e 's|vllm-openai:latest|vllm-openai:v0.35.0|' -e 's|Qwen2.5-7B-Instruct|Qwen2.5-7B-Instruct-AWQ|' k8s/vllm.yaml | kubectl apply -f -
+kubectl rollout status deploy/vllm --timeout=30m
+pkill -f "port-forward svc/vllm"
+kubectl port-forward svc/vllm 8000:8000 > /tmp/pf.log 2>&1 &
+sleep 3
+python3 bench/quality-test.py ask
+python3 bench/quality-test.py report
+```
+
+Mark the answers in `bench/quality-results/review.md`, then open `key.json` to see which model wrote which. Copy the folder off the VM before destroying it. To go back to the original model, run `kubectl apply -f k8s/vllm.yaml`.
+
+### Step 13. Routing test: AWQ overflow through LiteLLM (VM with 2 GPUs)
+Status: Written 2026-12-25, not yet run on a GPU. The load script was tried against a stand-in server on a laptop; the manifests and `routing-test.sh` were only syntax-checked.
+
+Rent a VM with **two** 24 GB GPUs and do Steps 4 and 5 (Step 5 should show 2 GPUs). `k8s/litellm.yaml` runs a LiteLLM proxy: requests go to the original model, and when that one refuses (queue full, HTTP 503) they are resent to the AWQ copy in `k8s/vllm-awq.yaml`.
+
+First check that a full queue really reaches AWQ, using a very low limit. "Answered by AWQ" in the table must be above 0%:
+
+```bash
+LIMIT=5 REQUESTS=50 RATES=20 bash bench/routing-test.sh routing
+```
+
+Then run the setups. Use the queue limit found in Step 11:
+
+```bash
+export LIMIT=100
+for s in original routing two-original two-awq; do bash bench/routing-test.sh $s; done
+```
+
+Each run sends 600 requests at 8, 16, 32 and 64 per second and saves `summary.md` under `bench/routing-results/`. A setup passes a rate when at least 95% were answered within 30 seconds. "Short answers" should be 0; otherwise the answers were not all 256 tokens and the runs are not comparable. These prompts differ from the Step 11 ones, so compare the routing setups only with each other.
+
+LiteLLM also falls back on other errors, such as a crashed server, so check `kubectl get pods` for restarts before reading the AWQ share as overflow. The proxy has no password: do not expose it outside the cluster.
+
 ### Reach Grafana or the API from your Mac (Laptop, macOS)
 Services run inside the VM. Open an SSH tunnel from your Mac, then use a local address:
 

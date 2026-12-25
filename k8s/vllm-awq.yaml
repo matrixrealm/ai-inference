@@ -1,0 +1,58 @@
+# A second model server with the compressed (AWQ) model, for the routing test.
+# It needs its own GPU. bench/routing-test.sh applies it; by hand:
+#   kubectl apply -f k8s/vllm-awq.yaml
+# It shares the model disk "hf-cache" created by k8s/vllm.yaml (same machine).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vllm-awq
+  labels: {app: vllm-awq}
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector:
+    matchLabels: {app: vllm-awq}
+  template:
+    metadata:
+      labels: {app: vllm-awq}
+    spec:
+      enableServiceLinks: false
+      runtimeClassName: nvidia
+      containers:
+      - name: vllm
+        image: vllm/vllm-openai:v0.35.0
+        args:
+        - --model=Qwen/Qwen2.5-7B-Instruct-AWQ
+        - --max-model-len=8192
+        - --gpu-memory-utilization=0.90
+        - --enable-prefix-caching
+        ports:
+        - {name: http, containerPort: 8000}
+        resources:
+          limits:
+            nvidia.com/gpu: 1
+        volumeMounts:
+        - {name: cache, mountPath: /root/.cache/huggingface}
+        - {name: shm, mountPath: /dev/shm}
+        startupProbe:
+          httpGet: {path: /health, port: 8000}
+          periodSeconds: 10
+          failureThreshold: 90
+        readinessProbe:
+          httpGet: {path: /health, port: 8000}
+          periodSeconds: 10
+      volumes:
+      - name: cache
+        persistentVolumeClaim: {claimName: hf-cache}
+      - name: shm
+        emptyDir: {medium: Memory, sizeLimit: 2Gi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: vllm-awq
+  labels: {app: vllm-awq}
+spec:
+  selector: {app: vllm-awq}
+  ports:
+  - {name: http, port: 8000, targetPort: 8000}
