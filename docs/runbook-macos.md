@@ -293,6 +293,50 @@ kubectl exec deploy/vllm -- vllm bench serve \
 
 With one GPU, a second `vllm` pod appears and stays `Pending`. To see why, run `kubectl describe pod <new-pod-name>` and read the events at the bottom; seen 2026-12-12: `0/1 nodes are available: 1 Insufficient nvidia.com/gpu`. After the queue empties, KEDA removes the extra pod after about five minutes.
 
+### Step 11. Burst test: what a queue limit changes (VM)
+Status: Script written, not yet run on a GPU.
+
+A reader asked what happens to queued requests when autoscaling cannot add a GPU. This test sends a rush of 600 requests and counts how many are answered within 30 seconds.
+
+Finish Steps 4 to 6 first (Step 10 is optional). Then:
+
+```bash
+cd ~/ai-inference && git pull
+bash bench/burst-test.sh
+```
+
+It runs four times and restarts vLLM before each one:
+
+| Run | Model | Queue limit |
+| --- | --- | --- |
+| 1 | Qwen2.5-7B-Instruct | none |
+| 2 | Qwen2.5-7B-Instruct | worked out from run 1 |
+| 3 | Qwen2.5-7B-Instruct-AWQ (compressed, about 5.6 GB) | none |
+| 4 | Qwen2.5-7B-Instruct-AWQ | worked out from run 3 |
+
+The queue limit is vLLM's `--max-num-queued-reqs`. It counts requests running and waiting together, and refuses extra ones with HTTP 503. By default the script sets it to 90 percent of what the server answered in time without a limit.
+
+While it runs, the script turns KEDA autoscaling off if it is on, and pins the vLLM image to `v0.35.0`. At the end it puts the normal model and autoscaling back.
+
+Other settings:
+
+```bash
+DEADLINE=60 bash bench/burst-test.sh          # allow 60 seconds
+LIMIT=120 bash bench/burst-test.sh            # choose the queue limit yourself
+MODELS=awq bash bench/burst-test.sh           # compressed model only
+```
+
+The results table prints at the end and is saved as `summary.md` in a new folder under `bench/burst-results/`. Copy it to your Mac before destroying the VM.
+
+What to compare:
+
+- **Answered within 30 s:** the number that matters to a user.
+- **Turned away:** what the limit costs.
+- **Failed:** should be 0. If not, read the matching `.txt` file.
+- **Time to last answer:** how long the server takes to recover.
+
+The answers are forced to the full 256 tokens (`--ignore-eos`) so both models do the same work. These numbers are therefore not directly comparable with the Step 10 run. The test also does not check answer quality, so the compressed model being faster does not show it is as good.
+
 ### Reach Grafana or the API from your Mac (Laptop, macOS)
 Services run inside the VM. Open an SSH tunnel from your Mac, then use a local address:
 
