@@ -306,13 +306,40 @@
       ]
     },
     {
+      "id": 31,
+      "type": "timeseries",
+      "title": "Tokens per engine step",
+      "description": "Continuous batching: average tokens handled in one engine step, across all requests in the batch. Empty when idle.",
+      "gridPos": {
+        "x": 0,
+        "y": 34,
+        "w": 24,
+        "h": 8
+      },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "min": 0
+        },
+        "overrides": []
+      },
+      "options": {},
+      "targets": [
+        {
+          "refId": "A",
+          "expr": "sum(rate(vllm:iteration_tokens_total_sum[1m])) / sum(rate(vllm:iteration_tokens_total_count[1m]))",
+          "legendFormat": "tokens per step"
+        }
+      ]
+    },
+    {
       "id": 12,
       "type": "row",
       "title": "Tokens and cost",
       "collapsed": false,
       "gridPos": {
         "x": 0,
-        "y": 34,
+        "y": 42,
         "w": 24,
         "h": 1
       },
@@ -325,7 +352,7 @@
       "description": "",
       "gridPos": {
         "x": 0,
-        "y": 35,
+        "y": 43,
         "w": 12,
         "h": 8
       },
@@ -352,7 +379,7 @@
       "description": "",
       "gridPos": {
         "x": 12,
-        "y": 35,
+        "y": 43,
         "w": 12,
         "h": 8
       },
@@ -379,7 +406,7 @@
       "description": "",
       "gridPos": {
         "x": 0,
-        "y": 43,
+        "y": 51,
         "w": 8,
         "h": 8
       },
@@ -406,7 +433,7 @@
       "description": "",
       "gridPos": {
         "x": 8,
-        "y": 43,
+        "y": 51,
         "w": 8,
         "h": 8
       },
@@ -433,7 +460,7 @@
       "description": "Uses the price per hour set at the top. Empty when idle.",
       "gridPos": {
         "x": 16,
-        "y": 43,
+        "y": 51,
         "w": 8,
         "h": 8
       },
@@ -460,7 +487,7 @@
       "collapsed": false,
       "gridPos": {
         "x": 0,
-        "y": 51,
+        "y": 59,
         "w": 24,
         "h": 1
       },
@@ -473,7 +500,7 @@
       "description": "",
       "gridPos": {
         "x": 0,
-        "y": 52,
+        "y": 60,
         "w": 12,
         "h": 8
       },
@@ -501,7 +528,7 @@
       "description": "",
       "gridPos": {
         "x": 12,
-        "y": 52,
+        "y": 60,
         "w": 12,
         "h": 8
       },
@@ -528,7 +555,7 @@
       "description": "",
       "gridPos": {
         "x": 0,
-        "y": 60,
+        "y": 68,
         "w": 8,
         "h": 8
       },
@@ -555,7 +582,7 @@
       "description": "",
       "gridPos": {
         "x": 8,
-        "y": 60,
+        "y": 68,
         "w": 8,
         "h": 8
       },
@@ -582,7 +609,7 @@
       "description": "0 means no hardware error.",
       "gridPos": {
         "x": 16,
-        "y": 60,
+        "y": 68,
         "w": 8,
         "h": 8
       },
@@ -609,7 +636,7 @@
       "collapsed": false,
       "gridPos": {
         "x": 0,
-        "y": 68,
+        "y": 76,
         "w": 24,
         "h": 1
       },
@@ -622,7 +649,7 @@
       "description": "1 = yes, 0 = no.",
       "gridPos": {
         "x": 0,
-        "y": 69,
+        "y": 77,
         "w": 8,
         "h": 8
       },
@@ -649,7 +676,7 @@
       "description": "",
       "gridPos": {
         "x": 8,
-        "y": 69,
+        "y": 77,
         "w": 8,
         "h": 8
       },
@@ -676,7 +703,7 @@
       "description": "",
       "gridPos": {
         "x": 16,
-        "y": 69,
+        "y": 77,
         "w": 8,
         "h": 8
       },
@@ -703,7 +730,7 @@
       "description": "",
       "gridPos": {
         "x": 0,
-        "y": 77,
+        "y": 85,
         "w": 8,
         "h": 8
       },
@@ -731,7 +758,7 @@
       "description": "",
       "gridPos": {
         "x": 8,
-        "y": 77,
+        "y": 85,
         "w": 8,
         "h": 8
       },
@@ -759,7 +786,7 @@
       "description": "",
       "gridPos": {
         "x": 16,
-        "y": 77,
+        "y": 85,
         "w": 8,
         "h": 8
       },
