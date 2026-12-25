@@ -6,7 +6,8 @@ metadata:
   name: vllm
 spec:
   selector:
-    matchLabels: {app: vllm}   # watch the Service that has this label
+    matchExpressions:          # watch the Services with either of these labels
+    - {key: app, operator: In, values: [vllm, vllm-awq]}
   endpoints:
   - port: http                 # the Service port with this name (8000)
     path: /metrics             # where vLLM publishes its numbers

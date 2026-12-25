@@ -1,0 +1,8 @@
+{"id": "maths-1", "prompt": "A shop sells pens in packs of 12. A school needs 150 pens. How many packs must it buy? Explain briefly.", "must_contain": ["13"]}
+{"id": "maths-2", "prompt": "A train travels 180 km in 2 hours 15 minutes. What is its average speed in km/h?", "must_contain": ["80"]}
+{"id": "logic-1", "prompt": "Asha is taller than Ben. Carla is shorter than Ben. Who is the shortest of the three?", "must_contain": ["Carla"]}
+{"id": "extract-1", "prompt": "Order 48213 was placed by R. Iyer on 3 March for 2 keyboards at 1,450 rupees each and shipped on 6 March. What was the order total in rupees, and on what date did it ship?", "must_contain": ["2900", "6 March"]}
+{"id": "json-1", "prompt": "Return only JSON with the keys name and age for this sentence: Meera is 34 years old.", "must_contain": ["\"name\"", "\"age\"", "34"]}
+{"id": "code-1", "prompt": "Write a Python function is_palindrome(s) that ignores case, spaces and punctuation."}
+{"id": "summary-1", "prompt": "Summarize in one sentence: Our web service was down for 40 minutes on Tuesday because an expired certificate stopped the load balancer from accepting connections. We renewed it and added an alert 30 days before expiry.", "must_contain": ["certificate"]}
+{"id": "explain-1", "prompt": "Explain in three sentences what a KV cache does in large language model inference."}
