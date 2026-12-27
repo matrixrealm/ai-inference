@@ -82,6 +82,6 @@ Two copies were already turning people away at the lowest rate tried (12% reject
 | One GPU (`original`) | 3.7% (22 of 600) | 578 | 0 | 0 | 192 |
 | Two GPUs (`two-original`) | 8.8% (53 of 600) | 547 | 0 | 0 | 94 |
 
-The second GPU roughly halved the time to the last answer (192 s to 94 s) and raised answers in time from 22 to 53, about 2.4 times. That is still under one request in ten: without a queue limit, two GPUs cannot keep up with 20 requests a second either. One run of each.
+The second GPU roughly halved the longest wait (192 s to 94 s; the "Last answer" column is the longest any one request waited) and raised answers in time from 22 to 53, about 2.4 times. That is still under one request in ten: without a queue limit, two GPUs cannot keep up with 20 requests a second either. One run of each.
 
 Grafana numbers for these runs: [metrics.md](metrics.md).
