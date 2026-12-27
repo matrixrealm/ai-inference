@@ -1,6 +1,6 @@
 # GPU inference on Kubernetes: step-by-step setup guide
 
-Dec 11, 2026 · @Monika Taneja
+Dec 11, 2026
 
 ## Before you start
 
