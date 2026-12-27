@@ -1,0 +1,34 @@
+{
+  "maths-1": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "maths-2": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "logic-1": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "extract-1": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "json-1": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "code-1": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "summary-1": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "explain-1": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  }
+}
