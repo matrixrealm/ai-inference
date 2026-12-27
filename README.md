@@ -148,6 +148,7 @@ KEDA asked for a second vLLM pod, and the scheduler could not place it:
 
 - [Step-by-step guide](docs/gpu-inference-on-kubernetes-guide.md): the original plan, from renting the VM to shutting it down.
 - [macOS runbook](docs/runbook-macos.md): the commands you type on a MacBook, with the problems hit and how each was fixed.
+- [When one GPU is not enough](docs/blog-when-one-gpu-is-not-enough.md): queue limits, AWQ and a second GPU under a rush of requests.
 - [Benchmark results](bench/results.md): the table above, with limits.
 
 ## Cost control
@@ -159,6 +160,8 @@ GPU billing runs while the instance exists. Before you destroy it, push this rep
 One RTX 3090 serving Qwen2.5-7B-Instruct kept up with 4 requests per second (512 tokens in, 128 out) at about $0.22 per million generated tokens, and fell behind at 8. Under a longer queue, KEDA asked for a second pod; with one GPU it stayed `Pending`.
 
 Known limits: one short run per rate, the load tester ran inside the server's pod (no network delay), and the vLLM image was not pinned to a version.
+
+A later round of tests with two RTX 3090s: under a rush of requests, a queue limit helped most, AWQ answered more in time for a small quality cost, and sending refused requests to the second GPU helped at light overload. See [When one GPU is not enough](docs/blog-when-one-gpu-is-not-enough.md).
 
 ## Contributing
 
