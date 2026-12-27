@@ -30,7 +30,7 @@ A queue limit (`--max-num-queued-reqs`) tells vLLM to turn extra requests away a
 | 80 | AWQ | 110 | 476 | 30 s |
 
 - **AWQ helped only with a limit.** It then answered about 25% more in time.
-- **A higher limit bought little.** Going from 20 to 80 added about 10% and made answers three to four times slower.
+- **A higher limit bought little.** Going from 20 to 80 added about 10% and made the slowest answer three to four times longer.
 - **The cost is rejections.** Your app must retry, or tell the user it is busy.
 
 ## AWQ gave up very little quality
@@ -39,15 +39,15 @@ A queue limit (`--max-num-queued-reqs`) tells vLLM to turn extra requests away a
 
 On 1,319 school maths problems (GSM8K), the original scored 84.9% and AWQ 83.4%. Each score is uncertain by about one point, so that gap could be chance.
 
-On 30 harder prompts of my own, the original got 21 right and AWQ 19. The two extra misses were both coding questions. Claude marked the answers without knowing which model wrote them.
+On 30 harder prompts written for this test, the original got 21 right and AWQ 19. The two extra misses were both coding questions. Claude marked the answers without knowing which model wrote them.
 
 AWQ also finished the maths set sooner: 470 seconds against 692, sending 16 questions at a time. That was one run each.
 
-## A second GPU needs overflow
+## Adding a second GPU
 
 ### Way 1: a plain Service splits the requests
 
-First I ran two copies of the original model, one per GPU, behind a plain Kubernetes Service. The Service splits requests between them from the start, with no waiting for one to fill up. In this run there was no queue limit, so nobody was turned away. All 600 requests arrived within about 30 seconds, far faster than the GPUs could answer them, so a long line formed. One GPU answered only 22 of the 600 within 30 seconds, and the last person waited about three minutes. Two GPUs answered 53 in time, and the line cleared in about half the time. Faster, but more than 9 in 10 people still waited too long.
+First I ran two copies of the original model, one per GPU, behind a plain Kubernetes Service. The Service splits requests between them from the start, with no waiting for one to fill up. In this run there was no queue limit, so nobody was turned away. All 600 requests arrived within about 30 seconds, far faster than the GPUs could answer them, so a long line formed. One GPU answered only 22 of the 600 within 30 seconds, and the longest wait was about three minutes. Two GPUs answered 53 in time, and their longest wait was about half that. Faster, but more than 9 in 10 people still waited too long.
 
 ![A plain Service splits requests between both GPUs](images/blog-gpu-rush/03-plain-service.png)
 
@@ -71,15 +71,15 @@ About half of the answers came from the second GPU, so it shares the load all th
 
 ## What I would do, and what broke
 
-1. **Set a queue limit first.** It costs nothing and it made the biggest difference.
-2. **With two or more GPUs, set up overflow before you buy another.** If one GPU refuses a request, try it on the other. At 4 requests a second, this raised answers in time from 88% to about 98%.
+1. **Set a queue limit first.** It is one setting, and it made the biggest difference.
+2. **If your GPUs are only slightly overloaded, set up overflow before you buy another.** If one GPU refuses a request, try it on the other. At 4 requests a second, this raised answers in time from 88% to about 98%.
 3. **Use AWQ where small quality losses are acceptable.** Check it on your own prompts, especially code.
 4. **Test your own limit.** Mine was 20 per GPU, and each GPU's cache stayed about 25% full. A higher limit may do better with two GPUs; I did not test it.
 
 Things that went wrong along the way:
 
-- LiteLLM v1.115.1 would not start without a master key. I used its test-only override, which you should not do in production.
-- The GPU driver was updated under the running machine, and the next run failed with a version mismatch.
+- LiteLLM v1.115.1 would not start without a master key. I used its test-only override, which you should not do in production. The override is not in the repo, so add it yourself before running the router ([steps](../tests/04-routing/README.md)).
+- The GPU driver appears to have been updated under the running machine, and the next run failed with a version mismatch.
 - Grafana's delay percentiles were rough: one showed 598 seconds where the benchmark measured 183.
 
 **Limits of these tests:** one rented machine, random prompts of a fixed length, and mostly one run per setting. The second-GPU tests used a different load script from the one-GPU test, so do not compare numbers between them.
