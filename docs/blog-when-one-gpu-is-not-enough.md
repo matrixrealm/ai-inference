@@ -39,7 +39,7 @@ A queue limit (`--max-num-queued-reqs`) tells vLLM to turn extra requests away a
 
 On 1,319 school maths problems (GSM8K), the original scored 84.9% and AWQ 83.4%. Each score is uncertain by about one point, so that gap could be chance.
 
-On 30 harder prompts written for this test, the original got 21 right and AWQ 19. The two extra misses were both coding questions. Claude marked the answers without knowing which model wrote them.
+On 30 harder prompts written for this test, the original got 21 right and AWQ 19. The two extra misses were both coding questions. An LLM judge marked the answers without knowing which model wrote them.
 
 AWQ also finished the maths set sooner: 470 seconds against 692, sending 16 questions at a time. That was one run each.
 
