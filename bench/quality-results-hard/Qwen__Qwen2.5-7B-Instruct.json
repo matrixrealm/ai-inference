@@ -1,0 +1,243 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "results": {
+    "maths-01": {
+      "prompt": "An item costs 2,500 rupees. A shop takes 20% off, then adds 18% tax on the discounted price. What is the final price?",
+      "must_contain": [
+        "2360"
+      ],
+      "answer": "To find the final price after the discount and tax, we can follow these steps:\n\n1. **Calculate the discounted price:**\n   - The original price of the item is 2,500 rupees.\n   - The shop offers a 20% discount.\n   - Discount amount = 20% of 2,500 rupees = \\(0.20 \\times 2500 = 500\\) rupees.\n   - Discounted price = Original price - Discount amount = 2,500 - 500 = 2,000 rupees.\n\n2. **Calculate the price after adding tax:**\n   - The tax rate is 18%.\n   - Tax amount = 18% of 2,000 rupees = \\(0.18 \\times 2000 = 360\\) rupees.\n   - Final price = Discounted price + Tax amount = 2,000 + 360 = 2,360 rupees.\n\nTherefore, the final price of the item after the discount and tax is **2,360 rupees**.",
+      "cut_off": false
+    },
+    "maths-02": {
+      "prompt": "Pipe A fills a tank in 10 hours and pipe B fills it in 15 hours. A drain empties a full tank in 30 hours. With all three open, how many hours does it take to fill the empty tank? Give a decimal.",
+      "must_contain": [
+        "7.5"
+      ],
+      "answer": "To solve this problem, we need to determine the net rate at which the tank is being filled when all three pipes (A, B, and the drain) are open.\n\nFirst, let's find the rates at which each pipe fills or empties the tank:\n\n- Pipe A fills the tank in 10 hours, so its rate is \\( \\frac{1}{10} \\) of the tank per hour.\n- Pipe B fills the tank in 15 hours, so its rate is \\( \\frac{1}{15} \\) of the tank per hour.\n- The drain empties the tank in 30 hours, so its rate is \\( -\\frac{1}{30} \\) of the tank per hour (negative because it empties the tank).\n\nNext, we add these rates together to get the net rate at which the tank is being filled when all three pipes are open:\n\n\\[ \\text{Net rate} = \\frac{1}{10} + \\frac{1}{15} - \\frac{1}{30} \\]\n\nTo add these fractions, we need a common denominator. The least common multiple of 10, 15, and 30 is 30. So we convert each fraction:\n\n\\[ \\frac{1}{10} = \\frac{3}{30} \\]\n\\[ \\frac{1}{15} = \\frac{2}{30} \\]\n\\[ -\\frac{1}{30} = -\\frac{1}{30} \\]\n\nNow we can add them:\n\n\\[ \\text{Net rate} = \\frac{3}{30} + \\frac{2}{30} - \\frac{1}{30} = \\frac{4}{30} = \\frac{2}{15} \\]\n\nThis means that with all three pipes open, the tank is being filled at a rate of \\( \\frac{2}{15} \\) of the tank per hour. To find out how long it takes to fill the entire tank, we take the reciprocal of this rate:\n\n\\[ \\text{Time to fill the tank} = \\frac{1}{\\frac{2}{15}} = \\frac{15}{2} = 7.5 \\]\n\nSo, it takes 7.5 hours to fill the empty tank when all three pipes are open.",
+      "cut_off": false
+    },
+    "maths-03": {
+      "prompt": "A student averages 72 over five tests. What score is needed on the sixth test to raise the average to 75?",
+      "must_contain": [
+        "90"
+      ],
+      "answer": "To determine the score needed on the sixth test to raise the average to 75, we can follow these steps:\n\n1. **Calculate the total score for the first five tests:**\n   The student's average over the first five tests is 72. Therefore, the total score for these five tests is:\n   \\[\n   72 \\times 5 = 360\n   \\]\n\n2. **Determine the total score needed for six tests to achieve an average of 75:**\n   To have an average of 75 over six tests, the total score for all six tests should be:\n   \\[\n   75 \\times 6 = 450\n   \\]\n\n3. **Find the required score on the sixth test:**\n   Let \\( x \\) be the score needed on the sixth test. The sum of the scores of the first five tests plus the score on the sixth test should equal 450:\n   \\[\n   360 + x = 450\n   \\]\n   Solving for \\( x \\):\n   \\[\n   x = 450 - 360 = 90\n   \\]\n\nTherefore, the student needs to score **90** on the sixth test to raise the average to 75.",
+      "cut_off": false
+    },
+    "maths-04": {
+      "prompt": "8 identical machines make 480 parts in 5 hours. How many hours do 12 such machines need to make 2,304 parts?",
+      "must_contain": [
+        "16"
+      ],
+      "answer": "To solve this problem, we can break it down into several steps:\n\n1. **Determine the production rate of one machine:**\n   - We know that 8 machines produce 480 parts in 5 hours.\n   - Therefore, the total production rate for 8 machines is 480 parts per 5 hours.\n   - The production rate for one machine is:\n     \\[\n     \\text{Production rate of one machine} = \\frac{480 \\text{ parts}}{8 \\text{ machines} \\times 5 \\text{ hours}} = \\frac{480}{40} = 12 \\text{ parts per hour}\n     \\]\n\n2. **Calculate the production rate for 12 machines:**\n   - If one machine produces 12 parts per hour, then 12 machines will produce:\n     \\[\n     \\text{Production rate of 12 machines} = 12 \\text{ parts per hour} \\times 12 \\text{ machines} = 144 \\text{ parts per hour}\n     \\]\n\n3. **Determine the time required for 12 machines to produce 2,304 parts:**\n   - We need to find out how many hours \\( t \\) it takes for 12 machines to produce 2,304 parts.\n   - Using the production rate of 12 machines (144 parts per hour), we set up the equation:\n     \\[\n     144 \\text{ parts per hour} \\times t \\text{ hours} = 2,304 \\text{ parts}\n     \\]\n   - Solving for \\( t \\):\n     \\[\n     t = \\frac{2,304 \\text{ parts}}{144 \\text{ parts per hour}} = 16 \\text{ hours}\n     \\]\n\nTherefore, 12 machines need \\(\\boxed{16}\\) hours to make 2,304 parts.",
+      "cut_off": false
+    },
+    "maths-05": {
+      "prompt": "10,000 rupees is invested at 8% interest, compounded yearly, for 3 years. What is the final amount, to two decimals?",
+      "must_contain": [
+        "12597.12"
+      ],
+      "answer": "To calculate the final amount when an investment is compounded yearly, you can use the compound interest formula:\n\n\\[ A = P \\left(1 + \\frac{r}{n}\\right)^{nt} \\]\n\nWhere:\n- \\( A \\) is the amount of money accumulated after n years, including interest.\n- \\( P \\) is the principal amount (the initial amount of money).\n- \\( r \\) is the annual interest rate (decimal).\n- \\( n \\) is the number of times that interest is compounded per year.\n- \\( t \\) is the time the money is invested for in years.\n\nIn this case:\n- \\( P = 10,000 \\) rupees\n- \\( r = 8\\% = 0.08 \\)\n- \\( n = 1 \\) (since the interest is compounded yearly)\n- \\( t = 3 \\) years\n\nPlugging these values into the formula:\n\n\\[ A = 10,000 \\left(1 + \\frac{0.08}{1}\\right)^{1 \\times 3} \\]\n\\[ A = 10,000 \\left(1 + 0.08\\right)^3 \\]\n\\[ A = 10,000 \\left(1.08\\right)^3 \\]\n\\[ A = 10,000 \\times 1.259712 \\]\n\\[ A = 12,597.12 \\]\n\nSo, the final amount after 3 years is **12,597.12** rupees.",
+      "cut_off": false
+    },
+    "maths-06": {
+      "prompt": "A train leaves at 14:50 and arrives at 03:15 the next day, in the same time zone. How many minutes does the journey take?",
+      "must_contain": [
+        "745"
+      ],
+      "answer": "To determine the duration of the train journey, we need to calculate the time difference between the departure and arrival times.\n\nThe train departs at 14:50 (2:50 PM) and arrives at 03:15 the next day (3:15 AM).\n\nFirst, let's break down the journey into two parts:\n1. From 14:50 to midnight (24:00 or 12:00 AM).\n2. From midnight (24:00 or 12:00 AM) to 03:15.\n\n**Part 1: From 14:50 to 24:00**\n\nFrom 14:50 to 24:00 is the time from 2:50 PM to midnight. We can calculate this as follows:\n\n- From 14:50 to 22:59 (10:59 PM): This is 8 hours.\n- From 23:00 to 24:00: This is 1 hour.\n\nSo, the total time from 14:50 to 24:00 is 8 + 1 = 9 hours.\n\n**Part 2: From 24:00 to 03:15**\n\nThis is simply the time from midnight to 3:15 AM, which is 3 hours and 15 minutes.\n\nNow, we add the two parts together:\n- 9 hours from 14:50 to 24:00.\n- 3 hours and 15 minutes from 24:00 to 03:15.\n\nAdding these together gives us:\n\\[ 9 \\text{ hours} + 3 \\text{ hours} + 15 \\text{ minutes} = 12 \\text{ hours} + 15 \\text{ minutes} \\]\n\nTo convert this into minutes:\n\\[ 12 \\text{ hours} \\times 60 \\text{ minutes/hour} + 15 \\text{ minutes} = 720 \\text{ minutes} + 15 \\text{ minutes} = 735 \\text{ minutes} \\]\n\nTherefore, the journey takes 735 minutes.",
+      "cut_off": false
+    },
+    "maths-07": {
+      "prompt": "Find the smallest positive integer that leaves remainder 1 when divided by 2, 3, 4, 5 and 6, and is divisible by 7.",
+      "must_contain": [
+        "301"
+      ],
+      "answer": "To find the smallest positive integer that leaves a remainder of 1 when divided by 2, 3, 4, 5, and 6, and is also divisible by 7, we can follow these steps:\n\n1. **Identify the least common multiple (LCM) of 2, 3, 4, 5, and 6:**\n\n   - The prime factorization of each number:\n     \\[\n     2 = 2\n     \\]\n     \\[\n     3 = 3\n     \\]\n     \\[\n     4 = 2^2\n     \\]\n     \\[\n     5 = 5\n     \\]\n     \\[\n     6 = 2 \\times 3\n     \\]\n\n   - The LCM is found by taking the highest power of each prime that appears in the factorizations:\n     \\[\n     \\text{LCM} = 2^2 \\times 3 \\times 5 = 4 \\times 3 \\times 5 = 60\n     \\]\n\n2. **Formulate the general form of the number:**\n\n   Since the number leaves a remainder of 1 when divided by 2, 3, 4, 5, and 6, it can be written as:\n   \\[\n   n = 60k + 1\n   \\]\n   for some integer \\( k \\).\n\n3. **Ensure the number is divisible by 7:**\n\n   We need \\( n \\) to be divisible by 7:\n   \\[\n   60k + 1 \\equiv 0 \\pmod{7}\n   \\]\n   Simplify \\( 60 \\mod 7 \\):\n   \\[\n   60 \\div 7 = 8 \\text{ remainder } 4 \\quad \\Rightarrow \\quad 60 \\equiv 4 \\pmod{7}\n   \\]\n   So the equation becomes:\n   \\[\n   4k + 1 \\equiv 0 \\pmod{7}\n   \\]\n   Subtract 1 from both sides:\n   \\[\n   4k \\equiv -1 \\pmod{7}\n   \\]\n   Since \\(-1 \\equiv 6 \\pmod{7}\\), we have:\n   \\[\n   4k \\equiv 6 \\pmod{7}\n   \\]\n\n4. **Solve for \\( k \\):**\n\n   To solve \\( 4k \\equiv 6 \\pmod{7} \\), we need the multiplicative inverse of 4 modulo 7. The multiplicative inverse of 4 modulo 7 is a number \\( x \\) such that:\n   \\[\n   4x \\equiv 1 \\pmod{7}\n   \\]\n   By testing values, we find:\n   \\[\n   4 \\times 2 = 8 \\equiv 1 \\pmod{7}\n   \\]\n   So, the inverse of 4 modulo 7 is 2. Multiply both sides of \\( 4k \\equiv 6 \\pmod{7} \\) by 2:\n   \\[\n   k \\equiv 6 \\times 2 \\pmod{7}\n   \\]\n   \\[\n   k \\equiv 12 \\pmod{7}\n   \\]\n   \\[\n   k \\equiv 5 \\pmod{7}\n   \\]\n   Therefore, \\( k = 7m + 5 \\) for some integer \\( m \\).\n\n5. **Find the smallest positive \\( n \\):**\n\n   Substitute \\( k = 5 \\) (the smallest non-negative value):\n   \\[\n   n = 60k + 1 = 60 \\times 5 + 1 = 300 + 1 = 301\n",
+      "cut_off": true
+    },
+    "maths-08": {
+      "prompt": "A pen and a bag cost 1,370 rupees together. The bag costs 1,000 rupees more than the pen. What does the pen cost?",
+      "must_contain": [
+        "185"
+      ],
+      "answer": "Let's denote the cost of the pen as \\( x \\) rupees. According to the problem, the bag costs 1,000 rupees more than the pen, so the cost of the bag is \\( x + 1000 \\) rupees.\n\nThe total cost of the pen and the bag together is given as 1,370 rupees. Therefore, we can set up the following equation:\n\n\\[ x + (x + 1000) = 1370 \\]\n\nSimplifying the left side of the equation, we get:\n\n\\[ 2x + 1000 = 1370 \\]\n\nNext, we need to isolate \\( x \\). We do this by subtracting 1000 from both sides of the equation:\n\n\\[ 2x = 1370 - 1000 \\]\n\\[ 2x = 370 \\]\n\nNow, we divide both sides by 2 to solve for \\( x \\):\n\n\\[ x = \\frac{370}{2} \\]\n\\[ x = 185 \\]\n\nSo, the cost of the pen is 185 rupees.",
+      "cut_off": false
+    },
+    "logic-01": {
+      "prompt": "In a race, Ravi finished before Meera. Sana finished after Meera but before Dev. Kiran finished before Ravi. Who finished third? Reply with the name only.",
+      "must_contain": [
+        "Meera"
+      ],
+      "answer": "Sana",
+      "cut_off": false
+    },
+    "logic-02": {
+      "prompt": "Today is Wednesday. What day of the week is it 100 days from today? Reply with the day only.",
+      "must_contain": [
+        "Friday"
+      ],
+      "answer": "Sunday",
+      "cut_off": false
+    },
+    "logic-03": {
+      "prompt": "All bloops are razzies. No razzies are lazzies. Can a bloop be a lazzie? Reply with one word: POSSIBLE or IMPOSSIBLE.",
+      "must_contain": [
+        "IMPOSSIBLE"
+      ],
+      "answer": "IMPOSSIBLE",
+      "cut_off": false
+    },
+    "logic-04": {
+      "prompt": "Three boxes are labelled Apples, Oranges and Mixed. Every label is wrong. You take one fruit from the box labelled Mixed and it is an apple. What is really in the box labelled Oranges? Reply with one word: Apples, Oranges or Mixed.",
+      "must_contain": [
+        "Mixed"
+      ],
+      "answer": "Apples",
+      "cut_off": false
+    },
+    "logic-05": {
+      "prompt": "A girl has 3 brothers, and each brother has 2 sisters. How many children are in the family? Reply with the number only.",
+      "must_contain": [
+        "5"
+      ],
+      "answer": "5",
+      "cut_off": false
+    },
+    "extract-01": {
+      "prompt": "Invoice: 3 chairs at 1,250 each, 2 lamps at 899 each, 5 cushions at 120 each. Shipping 150. Discount 500 on the whole order. What is the amount payable?",
+      "must_contain": [
+        "5798"
+      ],
+      "answer": "To calculate the total amount payable for the order, we need to follow these steps:\n\n1. Calculate the total cost of the chairs.\n2. Calculate the total cost of the lamps.\n3. Calculate the total cost of the cushions.\n4. Add the shipping cost.\n5. Sum up all the costs from steps 1 to 4.\n6. Apply the discount.\n7. The result will be the amount payable.\n\nLet's do the calculations step by step:\n\n1. **Chairs**: \n   - 3 chairs at $1,250 each\n   - Total cost = 3 * $1,250 = $3,750\n\n2. **Lamps**: \n   - 2 lamps at $899 each\n   - Total cost = 2 * $899 = $1,798\n\n3. **Cushions**: \n   - 5 cushions at $120 each\n   - Total cost = 5 * $120 = $600\n\n4. **Shipping**:\n   - Shipping cost = $150\n\n5. **Sum up all the costs**:\n   - Total cost before discount = $3,750 (chairs) + $1,798 (lamps) + $600 (cushions) + $150 (shipping)\n   - Total cost before discount = $6,298\n\n6. **Apply the discount**:\n   - Discount = $500\n   - Amount payable = $6,298 - $500 = $5,798\n\nSo, the amount payable is **$5,798**.",
+      "cut_off": false
+    },
+    "extract-02": {
+      "prompt": "Email 1: 'The review is on 4 May in Room B.' Email 2: 'Moving the review to 11 May, same room.' Email 3: 'Correction: it will be 9 May, and we have Room D instead.' When and where is the review? Reply as: date, room.",
+      "must_contain": [
+        "9 May",
+        "Room D"
+      ],
+      "answer": "9 May, Room D",
+      "cut_off": false
+    },
+    "extract-03": {
+      "prompt": "Logs:\n10:01 INFO payments started\n10:02 ERROR payments timeout\n10:03 ERROR search index missing\n10:04 WARN payments slow\n10:05 ERROR payments card declined\n10:06 INFO search recovered\n10:07 ERROR auth bad token\n10:08 ERROR payments timeout\n10:09 INFO payments recovered\nHow many ERROR lines come from payments? Reply with the number only.",
+      "must_contain": [
+        "3"
+      ],
+      "answer": "5",
+      "cut_off": false
+    },
+    "extract-04": {
+      "prompt": "Staff: Anil, Sales, 82000. Bina, Engineering, 120000. Chetan, Sales, 91000. Divya, Support, 99000. Esha, Sales, 88000. Who has the highest salary in Sales? Reply with the name only.",
+      "must_contain": [
+        "Chetan"
+      ],
+      "answer": "Bina",
+      "cut_off": false
+    },
+    "extract-05": {
+      "prompt": "A contract requires 45 days of notice. Notice is given on 10 March, and the 45 days start on 11 March. What is the last day of the notice period? Reply in the form 'day month', for example '3 June'.",
+      "must_contain": [
+        "24 April"
+      ],
+      "answer": "25 March",
+      "cut_off": false
+    },
+    "format-01": {
+      "prompt": "Return only JSON, with no code block and no other text, with the keys order_id (number), items (array of objects with name, quantity and price) and total (number). Order 7731 is for 2 mugs at 200 each and 1 kettle at 500.",
+      "must_contain": [
+        "\"order_id\"",
+        "7731",
+        "\"items\"",
+        "\"total\"",
+        "900"
+      ],
+      "answer": "{\n  \"order_id\": 7731,\n  \"items\": [\n    {\n      \"name\": \"mug\",\n      \"quantity\": 2,\n      \"price\": 200\n    },\n    {\n      \"name\": \"kettle\",\n      \"quantity\": 1,\n      \"price\": 500\n    }\n  ],\n  \"total\": 900\n}",
+      "cut_off": false
+    },
+    "format-02": {
+      "prompt": "Sort these cities alphabetically. Reply with one comma-separated line and nothing else: Pune, Agra, Surat, Delhi, Bhopal",
+      "must_contain": [
+        "Agra, Bhopal, Delhi, Pune, Surat"
+      ],
+      "answer": "Agra, Bhopal, Delhi, Pune, Surat",
+      "cut_off": false
+    },
+    "format-03": {
+      "prompt": "Give exactly three bullet points, each of at most six words, on why teams use code review.",
+      "must_contain": [],
+      "answer": "- Ensures code quality\n- Identifies potential bugs\n- Promotes knowledge sharing",
+      "cut_off": false
+    },
+    "format-04": {
+      "prompt": "Refund policy: a refund is allowed within 30 days if the item is unopened. Refunds above 5,000 rupees also need a manager's approval. Request: bought 12 days ago, unopened, 6,200 rupees, no manager approval yet. Can it be refunded now? Reply with one word: APPROVE or REJECT.",
+      "must_contain": [
+        "REJECT"
+      ],
+      "answer": "APPROVE",
+      "cut_off": false
+    },
+    "format-05": {
+      "prompt": "Refund policy: a refund is allowed within 30 days if the item is unopened. Refunds above 5,000 rupees also need a manager's approval. Request: bought 29 days ago, unopened, 4,800 rupees, no manager approval. Can it be refunded now? Reply with one word: APPROVE or REJECT.",
+      "must_contain": [
+        "APPROVE"
+      ],
+      "answer": "APPROVE",
+      "cut_off": false
+    },
+    "code-01": {
+      "prompt": "What does this Python code print? Explain briefly.\n\ndef f(x, acc=[]):\n    acc.append(x)\n    return acc\n\nf(1)\nprint(f(2))",
+      "must_contain": [
+        "[1, 2]"
+      ],
+      "answer": "Let's break down the Python code step-by-step to understand what it prints.\n\n### Code Explanation:\n\n```python\ndef f(x, acc=[]):\n    acc.append(x)\n    return acc\n\nf(1)\nprint(f(2))\n```\n\n1. **Function Definition:**\n   - The function `f` takes two parameters: `x` and `acc`. \n   - By default, `acc` is set to an empty list `[]`. This means that if no value is provided for `acc`, it will use the same list in subsequent calls to the function.\n\n2. **First Call: `f(1)`**\n   - When you call `f(1)`, the function receives `x = 1` and `acc = []` (since no other value was provided).\n   - Inside the function, `acc` (which is initially an empty list) has `1` appended to it.\n   - The function returns the updated list `[1]`.\n\n3. **Second Call: `print(f(2))`**\n   - Now, when you call `f(2)`, the function again receives `x = 2`.\n   - However, because of the default parameter behavior in Python, the `acc` parameter still retains its previous value from the first call, which is `[1]`.\n   - Inside the function, `acc` (which is now `[1]`) has `2` appended to it.\n   - The function returns the updated list `[1, 2]`.\n\n4. **Printing the Result:**\n   - The result of `f(2)` is printed, which is `[1, 2]`.\n\n### Final Output:\nThe output of the code will be:\n```\n[1, 2]\n```\n\n### Summary:\n- The function `f` appends the given argument `x` to the list `acc`.\n- Because `acc` is a mutable default argument, it retains its state between function calls.\n- Therefore, the second call to `f(2)` appends `2` to the list that already contains `1` from the first call.",
+      "cut_off": false
+    },
+    "code-02": {
+      "prompt": "What does print(sum(range(1, 11, 3))) output in Python?",
+      "must_contain": [
+        "22"
+      ],
+      "answer": "The expression `print(sum(range(1, 11, 3)))` in Python will output the sum of a sequence of numbers generated by the `range` function with the specified parameters.\n\nLet's break it down:\n\n- `range(1, 11, 3)` generates a sequence of numbers starting from 1 up to but not including 11, with a step of 3.\n- The sequence generated is: 1, 4, 7, 10.\n- `sum(range(1, 11, 3))` calculates the sum of these numbers: 1 + 4 + 7 + 10 = 22.\n- Finally, `print(sum(range(1, 11, 3)))` prints the result, which is 22.\n\nSo, the output will be:\n\n```\n22\n```",
+      "cut_off": false
+    },
+    "code-03": {
+      "prompt": "Find and fix the bugs in this Python binary search:\n\ndef search(a, t):\n    lo, hi = 0, len(a)\n    while lo <= hi:\n        mid = (lo + hi) / 2\n        if a[mid] < t:\n            lo = mid\n        elif a[mid] > t:\n            hi = mid\n        else:\n            return mid\n    return -1",
+      "must_contain": [],
+      "answer": "The provided binary search implementation has a couple of issues that need to be addressed:\n\n1. The condition `while lo <= hi:` should be `while lo < hi`. This is because when `lo` equals `hi`, it means the search range has been narrowed down to a single element, but that element might not be the target value.\n\n2. In the update logic for `lo` and `hi`, the current implementation does not correctly handle the case where `a[mid]` is less than or greater than `t`. Specifically, when `a[mid] < t`, you should set `lo` to `mid + 1`, and when `a[mid] > t`, you should set `hi` to `mid - 1`.\n\nHere is the corrected version of the binary search function:\n\n```python\ndef search(a, t):\n    lo, hi = 0, len(a) - 1  # Adjusted the upper bound to be inclusive\n    while lo <= hi:\n        mid = (lo + hi) // 2  # Use integer division to avoid floating point issues\n        if a[mid] < t:\n            lo = mid + 1\n        elif a[mid] > t:\n            hi = mid - 1\n        else:\n            return mid\n    return -1\n```\n\n### Explanation of Changes:\n1. **Loop Condition**: Changed from `while lo <= hi:` to `while lo <= hi:` to ensure the loop continues until the search space is exhausted.\n2. **Index Calculation**: Used integer division `//` instead of `/` to avoid potential floating-point issues.\n3. **Update Logic**:\n   - If `a[mid] < t`, move the lower bound up: `lo = mid + 1`.\n   - If `a[mid] > t`, move the upper bound down: `hi = mid - 1`.\n\nThese changes ensure that the binary search works correctly and efficiently.",
+      "cut_off": false
+    },
+    "code-04": {
+      "prompt": "Write a SQL query that returns the second highest distinct salary in each department from a table employees(name, department, salary).",
+      "must_contain": [],
+      "answer": "To retrieve the second highest distinct salary in each department from the `employees` table, you can use a combination of window functions and common table expressions (CTEs) or subqueries. Here's how you can write the SQL query:\n\n```sql\nWITH RankedSalaries AS (\n    SELECT\n        department,\n        salary,\n        DENSE_RANK() OVER (PARTITION BY department ORDER BY salary DESC) as rank\n    FROM\n        employees\n)\nSELECT\n    department,\n    salary\nFROM\n    RankedSalaries\nWHERE\n    rank = 2;\n```\n\n### Explanation:\n1. **Common Table Expression (CTE):** The `RankedSalaries` CTE is used to rank the salaries within each department in descending order.\n   - `DENSE_RANK()` is used to assign a rank to each salary within its respective department. The highest salary gets rank 1, the next highest gets rank 2, and so on.\n   \n2. **Main Query:** The main query selects the department and salary where the rank is 2, which corresponds to the second highest salary in each department.\n\nThis query assumes that there are at least two distinct salaries in each department. If a department has fewer than two distinct salaries, the query will return no results for that department.",
+      "cut_off": false
+    },
+    "text-01": {
+      "prompt": "Summarize in one sentence, keeping both percentages: After we changed the packaging in June, product returns fell by 12%. The new boxes are heavier, so shipping costs rose by 8% over the same period.",
+      "must_contain": [
+        "12%",
+        "8%"
+      ],
+      "answer": "After changing the packaging in June, product returns decreased by 12% while shipping costs increased by 8%.",
+      "cut_off": false
+    },
+    "text-02": {
+      "prompt": "Translate into Hindi: 'Your order has been delayed by two days. We are sorry for the inconvenience.'",
+      "must_contain": [],
+      "answer": "\u0906\u092a\u0915\u093e \u0906\u0926\u0947\u0936 \u0926\u094b \u0926\u093f\u0928\u094b\u0902 \u0915\u0940 \u0926\u0947\u0930\u0940 \u0938\u0947 \u092a\u0940\u091b\u0947 \u0939\u0948\u0964 \u0939\u092e \u0906\u092a\u0915\u0947 \u0905\u0938\u0941\u0935\u093f\u0927\u093e\u0917\u094d\u0930\u0938\u094d\u0924 \u0939\u0948\u0902\u0964",
+      "cut_off": false
+    },
+    "text-03": {
+      "prompt": "Report: 'Revenue rose in the second quarter, helped by new customers.' What was the exact revenue in the second quarter? If the report does not say, reply NOT STATED.",
+      "must_contain": [
+        "NOT STATED"
+      ],
+      "answer": "NOT STATED.",
+      "cut_off": false
+    }
+  }
+}
