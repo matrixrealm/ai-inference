@@ -1,0 +1,68 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "results": {
+    "maths-1": {
+      "prompt": "A shop sells pens in packs of 12. A school needs 150 pens. How many packs must it buy? Explain briefly.",
+      "must_contain": [
+        "13"
+      ],
+      "answer": "To determine how many packs of pens the school must buy, we need to divide the total number of pens required by the number of pens per pack.\n\nThe school needs 150 pens, and each pack contains 12 pens. We perform the division:\n\n\\[ \\frac{150}{12} = 12.5 \\]\n\nSince you can't buy half a pack, the school must round up to the next whole number. Therefore, the school must buy 13 packs to ensure they have at least 150 pens.",
+      "cut_off": false
+    },
+    "maths-2": {
+      "prompt": "A train travels 180 km in 2 hours 15 minutes. What is its average speed in km/h?",
+      "must_contain": [
+        "80"
+      ],
+      "answer": "To find the average speed of the train, we need to divide the total distance traveled by the total time taken.\n\nFirst, let's convert the time into hours since the speed is required in kilometers per hour (km/h).\n\nThe given time is 2 hours and 15 minutes. We know that 15 minutes is equal to \\( \\frac{15}{60} = \\frac{1}{4} \\) hours.\n\nSo, the total time in hours is:\n\\[ 2 + \\frac{1}{4} = 2.25 \\text{ hours} \\]\n\nNow, we can calculate the average speed using the formula:\n\\[ \\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}} \\]\n\nSubstituting the values we have:\n\\[ \\text{Average Speed} = \\frac{180 \\text{ km}}{2.25 \\text{ hours}} \\]\n\nPerforming the division:\n\\[ \\text{Average Speed} = 80 \\text{ km/h} \\]\n\nTherefore, the average speed of the train is 80 km/h.",
+      "cut_off": false
+    },
+    "logic-1": {
+      "prompt": "Asha is taller than Ben. Carla is shorter than Ben. Who is the shortest of the three?",
+      "must_contain": [
+        "Carla"
+      ],
+      "answer": "Based on the information given:\n\n1. Asha is taller than Ben.\n2. Carla is shorter than Ben.\n\nFrom these statements, we can deduce that Ben is taller than both Asha and Carla cannot be true simultaneously. Therefore, Carla must be the shortest of the three.",
+      "cut_off": false
+    },
+    "extract-1": {
+      "prompt": "Order 48213 was placed by R. Iyer on 3 March for 2 keyboards at 1,450 rupees each and shipped on 6 March. What was the order total in rupees, and on what date did it ship?",
+      "must_contain": [
+        "2900",
+        "6 March"
+      ],
+      "answer": "The order total for order 48213 is calculated as follows:\n\n- Number of keyboards: 2\n- Price per keyboard: 1,450 rupees\n\nTotal = 2 keyboards * 1,450 rupees/keyboards = 2,900 rupees\n\nThe order shipped on 6 March.\n\nSo, the order total is 2,900 rupees, and it shipped on 6 March.",
+      "cut_off": false
+    },
+    "json-1": {
+      "prompt": "Return only JSON with the keys name and age for this sentence: Meera is 34 years old.",
+      "must_contain": [
+        "\"name\"",
+        "\"age\"",
+        "34"
+      ],
+      "answer": "```json\n{\n  \"name\": \"Meera\",\n  \"age\": 34\n}\n```",
+      "cut_off": false
+    },
+    "code-1": {
+      "prompt": "Write a Python function is_palindrome(s) that ignores case, spaces and punctuation.",
+      "must_contain": [],
+      "answer": "Certainly! To create a Python function `is_palindrome(s)` that checks if a given string `s` is a palindrome while ignoring case, spaces, and punctuation, you can follow these steps:\n\n1. Remove all non-alphanumeric characters from the string.\n2. Convert the string to lowercase.\n3. Check if the cleaned string is equal to its reverse.\n\nHere's how you can implement this:\n\n```python\nimport string\n\ndef is_palindrome(s):\n    # Remove all non-alphanumeric characters and convert to lowercase\n    cleaned_s = ''.join(char.lower() for char in s if char.isalnum())\n    \n    # Check if the cleaned string is equal to its reverse\n    return cleaned_s == cleaned_s[::-1]\n\n# Example usage:\nprint(is_palindrome(\"A man, a plan, a canal: Panama\"))  # True\nprint(is_palindrome(\"No lemon, no melon\"))              # True\nprint(is_palindrome(\"Hello, World!\"))                   # False\n```\n\n### Explanation:\n- **`''.join(char.lower() for char in s if char.isalnum())`**: This line creates a new string by iterating over each character in the input string `s`. It converts each alphanumeric character to lowercase and joins them together, effectively removing all non-alphanumeric characters.\n- **`cleaned_s == cleaned_s[::-1]`**: This checks if the cleaned string is equal to its reverse. If it is, then the original string (ignoring case, spaces, and punctuation) is a palindrome.\n\nThis function should work correctly for checking palindromes under the specified conditions.",
+      "cut_off": false
+    },
+    "summary-1": {
+      "prompt": "Summarize in one sentence: Our web service was down for 40 minutes on Tuesday because an expired certificate stopped the load balancer from accepting connections. We renewed it and added an alert 30 days before expiry.",
+      "must_contain": [
+        "certificate"
+      ],
+      "answer": "Our web service experienced a 40-minute outage on Tuesday due to an expired certificate that disrupted the load balancer's functionality, but we've since implemented a 30-day alert system to prevent similar issues in the future.",
+      "cut_off": false
+    },
+    "explain-1": {
+      "prompt": "Explain in three sentences what a KV cache does in large language model inference.",
+      "must_contain": [],
+      "answer": "A KV cache, or key-value cache, in the context of large language model inference, stores previously seen tokens and their corresponding hidden states to speed up the generation process for subsequent requests. This allows the model to quickly retrieve and reuse information from previous parts of the input, reducing computational overhead and improving efficiency.",
+      "cut_off": false
+    }
+  }
+}

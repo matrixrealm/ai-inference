@@ -1,0 +1,122 @@
+{
+  "maths-01": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "maths-02": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "maths-03": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "maths-04": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "maths-05": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "maths-06": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "maths-07": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "maths-08": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "logic-01": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "logic-02": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "logic-03": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "logic-04": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "logic-05": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "extract-01": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "extract-02": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "extract-03": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "extract-04": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "extract-05": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "format-01": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "format-02": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "format-03": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "format-04": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "format-05": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "code-01": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "code-02": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "code-03": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "code-04": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "text-01": {
+    "A": "Qwen/Qwen2.5-7B-Instruct-AWQ",
+    "B": "Qwen/Qwen2.5-7B-Instruct"
+  },
+  "text-02": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  },
+  "text-03": {
+    "A": "Qwen/Qwen2.5-7B-Instruct",
+    "B": "Qwen/Qwen2.5-7B-Instruct-AWQ"
+  }
+}

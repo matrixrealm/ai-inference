@@ -1,0 +1,4543 @@
+{
+ "summary": {
+  "sent": 600,
+  "in_time": 324,
+  "in_time_percent": 54.0,
+  "late": 0,
+  "rejected": 276,
+  "failed": 0,
+  "served_by": {
+   "original": 160,
+   "awq": 164
+  },
+  "awq_percent": 50.6,
+  "last_answer_seconds": 10.14,
+  "short_answers": 0
+ },
+ "requests": [
+  {
+   "number": 0,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.358
+  },
+  {
+   "number": 1,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.246
+  },
+  {
+   "number": 2,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.142
+  },
+  {
+   "number": 3,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.05
+  },
+  {
+   "number": 4,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.942
+  },
+  {
+   "number": 5,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.813
+  },
+  {
+   "number": 6,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.715
+  },
+  {
+   "number": 7,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.618
+  },
+  {
+   "number": 8,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.494
+  },
+  {
+   "number": 9,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.603
+  },
+  {
+   "number": 10,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.476
+  },
+  {
+   "number": 11,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.365
+  },
+  {
+   "number": 12,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.241
+  },
+  {
+   "number": 13,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.526
+  },
+  {
+   "number": 14,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.401
+  },
+  {
+   "number": 15,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.295
+  },
+  {
+   "number": 16,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.169
+  },
+  {
+   "number": 17,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.448
+  },
+  {
+   "number": 18,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.325
+  },
+  {
+   "number": 19,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.433
+  },
+  {
+   "number": 20,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.105
+  },
+  {
+   "number": 21,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.002
+  },
+  {
+   "number": 22,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.898
+  },
+  {
+   "number": 23,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.776
+  },
+  {
+   "number": 24,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.653
+  },
+  {
+   "number": 25,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.542
+  },
+  {
+   "number": 26,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.414
+  },
+  {
+   "number": 27,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.297
+  },
+  {
+   "number": 28,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.185
+  },
+  {
+   "number": 29,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.062
+  },
+  {
+   "number": 30,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.943
+  },
+  {
+   "number": 31,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.821
+  },
+  {
+   "number": 32,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.692
+  },
+  {
+   "number": 33,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.585
+  },
+  {
+   "number": 34,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.463
+  },
+  {
+   "number": 35,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.34
+  },
+  {
+   "number": 36,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.205
+  },
+  {
+   "number": 37,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.093
+  },
+  {
+   "number": 38,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 4.974
+  },
+  {
+   "number": 39,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 4.851
+  },
+  {
+   "number": 40,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.108
+  },
+  {
+   "number": 41,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.1
+  },
+  {
+   "number": 42,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.097
+  },
+  {
+   "number": 43,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.097
+  },
+  {
+   "number": 44,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.121
+  },
+  {
+   "number": 45,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.111
+  },
+  {
+   "number": 46,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.131
+  },
+  {
+   "number": 47,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.093
+  },
+  {
+   "number": 48,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.106
+  },
+  {
+   "number": 49,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.104
+  },
+  {
+   "number": 50,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 51,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.106
+  },
+  {
+   "number": 52,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.102
+  },
+  {
+   "number": 53,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.104
+  },
+  {
+   "number": 54,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.106
+  },
+  {
+   "number": 55,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 56,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.11
+  },
+  {
+   "number": 57,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.105
+  },
+  {
+   "number": 58,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.108
+  },
+  {
+   "number": 59,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.103
+  },
+  {
+   "number": 60,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.092
+  },
+  {
+   "number": 61,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.104
+  },
+  {
+   "number": 62,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.105
+  },
+  {
+   "number": 63,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.11
+  },
+  {
+   "number": 64,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.097
+  },
+  {
+   "number": 65,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.111
+  },
+  {
+   "number": 66,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.1
+  },
+  {
+   "number": 67,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.116
+  },
+  {
+   "number": 68,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 69,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.094
+  },
+  {
+   "number": 70,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.104
+  },
+  {
+   "number": 71,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.113
+  },
+  {
+   "number": 72,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.095
+  },
+  {
+   "number": 73,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.117
+  },
+  {
+   "number": 74,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 75,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.388
+  },
+  {
+   "number": 76,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.312
+  },
+  {
+   "number": 77,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.211
+  },
+  {
+   "number": 78,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.106
+  },
+  {
+   "number": 79,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.246
+  },
+  {
+   "number": 80,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.119
+  },
+  {
+   "number": 81,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.0
+  },
+  {
+   "number": 82,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.286
+  },
+  {
+   "number": 83,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.161
+  },
+  {
+   "number": 84,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.054
+  },
+  {
+   "number": 85,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.922
+  },
+  {
+   "number": 86,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.218
+  },
+  {
+   "number": 87,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.095
+  },
+  {
+   "number": 88,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.202
+  },
+  {
+   "number": 89,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.079
+  },
+  {
+   "number": 90,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.361
+  },
+  {
+   "number": 91,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.238
+  },
+  {
+   "number": 92,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.516
+  },
+  {
+   "number": 93,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.398
+  },
+  {
+   "number": 94,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.657
+  },
+  {
+   "number": 95,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.18
+  },
+  {
+   "number": 96,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.079
+  },
+  {
+   "number": 97,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.964
+  },
+  {
+   "number": 98,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.866
+  },
+  {
+   "number": 99,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.748
+  },
+  {
+   "number": 100,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.614
+  },
+  {
+   "number": 101,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.506
+  },
+  {
+   "number": 102,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.397
+  },
+  {
+   "number": 103,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.308
+  },
+  {
+   "number": 104,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.144
+  },
+  {
+   "number": 105,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.019
+  },
+  {
+   "number": 106,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.939
+  },
+  {
+   "number": 107,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.816
+  },
+  {
+   "number": 108,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.692
+  },
+  {
+   "number": 109,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.571
+  },
+  {
+   "number": 110,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.447
+  },
+  {
+   "number": 111,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.323
+  },
+  {
+   "number": 112,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.2
+  },
+  {
+   "number": 113,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.078
+  },
+  {
+   "number": 114,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 4.954
+  },
+  {
+   "number": 115,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 116,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.123
+  },
+  {
+   "number": 117,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.114
+  },
+  {
+   "number": 118,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.106
+  },
+  {
+   "number": 119,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.1
+  },
+  {
+   "number": 120,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.107
+  },
+  {
+   "number": 121,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.116
+  },
+  {
+   "number": 122,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.106
+  },
+  {
+   "number": 123,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.119
+  },
+  {
+   "number": 124,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.101
+  },
+  {
+   "number": 125,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.121
+  },
+  {
+   "number": 126,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.11
+  },
+  {
+   "number": 127,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.108
+  },
+  {
+   "number": 128,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.107
+  },
+  {
+   "number": 129,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.118
+  },
+  {
+   "number": 130,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.113
+  },
+  {
+   "number": 131,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.113
+  },
+  {
+   "number": 132,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.114
+  },
+  {
+   "number": 133,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.109
+  },
+  {
+   "number": 134,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.11
+  },
+  {
+   "number": 135,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.118
+  },
+  {
+   "number": 136,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.101
+  },
+  {
+   "number": 137,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.109
+  },
+  {
+   "number": 138,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.127
+  },
+  {
+   "number": 139,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.116
+  },
+  {
+   "number": 140,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.108
+  },
+  {
+   "number": 141,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.116
+  },
+  {
+   "number": 142,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.089
+  },
+  {
+   "number": 143,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.119
+  },
+  {
+   "number": 144,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.107
+  },
+  {
+   "number": 145,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.122
+  },
+  {
+   "number": 146,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.128
+  },
+  {
+   "number": 147,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.103
+  },
+  {
+   "number": 148,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 149,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.119
+  },
+  {
+   "number": 150,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.436
+  },
+  {
+   "number": 151,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.353
+  },
+  {
+   "number": 152,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.245
+  },
+  {
+   "number": 153,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.137
+  },
+  {
+   "number": 154,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.092
+  },
+  {
+   "number": 155,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.93
+  },
+  {
+   "number": 156,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.863
+  },
+  {
+   "number": 157,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.735
+  },
+  {
+   "number": 158,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.616
+  },
+  {
+   "number": 159,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.489
+  },
+  {
+   "number": 160,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.366
+  },
+  {
+   "number": 161,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.254
+  },
+  {
+   "number": 162,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.131
+  },
+  {
+   "number": 163,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.023
+  },
+  {
+   "number": 164,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.892
+  },
+  {
+   "number": 165,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.036
+  },
+  {
+   "number": 166,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.916
+  },
+  {
+   "number": 167,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.148
+  },
+  {
+   "number": 168,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.666
+  },
+  {
+   "number": 169,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.546
+  },
+  {
+   "number": 170,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.265
+  },
+  {
+   "number": 171,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.679
+  },
+  {
+   "number": 172,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.116
+  },
+  {
+   "number": 173,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.041
+  },
+  {
+   "number": 174,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.91
+  },
+  {
+   "number": 175,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.789
+  },
+  {
+   "number": 176,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.686
+  },
+  {
+   "number": 177,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.566
+  },
+  {
+   "number": 178,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.442
+  },
+  {
+   "number": 179,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.339
+  },
+  {
+   "number": 180,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.215
+  },
+  {
+   "number": 181,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.092
+  },
+  {
+   "number": 182,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.97
+  },
+  {
+   "number": 183,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.833
+  },
+  {
+   "number": 184,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.703
+  },
+  {
+   "number": 185,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.586
+  },
+  {
+   "number": 186,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.474
+  },
+  {
+   "number": 187,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.353
+  },
+  {
+   "number": 188,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.232
+  },
+  {
+   "number": 189,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.105
+  },
+  {
+   "number": 190,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.119
+  },
+  {
+   "number": 191,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.127
+  },
+  {
+   "number": 192,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.13
+  },
+  {
+   "number": 193,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 194,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.125
+  },
+  {
+   "number": 195,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 196,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.119
+  },
+  {
+   "number": 197,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.129
+  },
+  {
+   "number": 198,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.116
+  },
+  {
+   "number": 199,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.147
+  },
+  {
+   "number": 200,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.111
+  },
+  {
+   "number": 201,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.121
+  },
+  {
+   "number": 202,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.126
+  },
+  {
+   "number": 203,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.114
+  },
+  {
+   "number": 204,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.109
+  },
+  {
+   "number": 205,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.128
+  },
+  {
+   "number": 206,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.14
+  },
+  {
+   "number": 207,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.13
+  },
+  {
+   "number": 208,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.121
+  },
+  {
+   "number": 209,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.1
+  },
+  {
+   "number": 210,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.135
+  },
+  {
+   "number": 211,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.097
+  },
+  {
+   "number": 212,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.11
+  },
+  {
+   "number": 213,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.131
+  },
+  {
+   "number": 214,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.127
+  },
+  {
+   "number": 215,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.156
+  },
+  {
+   "number": 216,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.14
+  },
+  {
+   "number": 217,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.12
+  },
+  {
+   "number": 218,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.188
+  },
+  {
+   "number": 219,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.133
+  },
+  {
+   "number": 220,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.131
+  },
+  {
+   "number": 221,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.155
+  },
+  {
+   "number": 222,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.1
+  },
+  {
+   "number": 223,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.139
+  },
+  {
+   "number": 224,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 2.317
+  },
+  {
+   "number": 225,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.086
+  },
+  {
+   "number": 226,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.435
+  },
+  {
+   "number": 227,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.342
+  },
+  {
+   "number": 228,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.228
+  },
+  {
+   "number": 229,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.136
+  },
+  {
+   "number": 230,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.029
+  },
+  {
+   "number": 231,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.9
+  },
+  {
+   "number": 232,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.796
+  },
+  {
+   "number": 233,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.67
+  },
+  {
+   "number": 234,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.567
+  },
+  {
+   "number": 235,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.445
+  },
+  {
+   "number": 236,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.337
+  },
+  {
+   "number": 237,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.224
+  },
+  {
+   "number": 238,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.117
+  },
+  {
+   "number": 239,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.985
+  },
+  {
+   "number": 240,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.107
+  },
+  {
+   "number": 241,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.984
+  },
+  {
+   "number": 242,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.879
+  },
+  {
+   "number": 243,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.755
+  },
+  {
+   "number": 244,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.036
+  },
+  {
+   "number": 245,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.913
+  },
+  {
+   "number": 246,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.352
+  },
+  {
+   "number": 247,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.253
+  },
+  {
+   "number": 248,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.15
+  },
+  {
+   "number": 249,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.039
+  },
+  {
+   "number": 250,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.924
+  },
+  {
+   "number": 251,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.806
+  },
+  {
+   "number": 252,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.674
+  },
+  {
+   "number": 253,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.569
+  },
+  {
+   "number": 254,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.446
+  },
+  {
+   "number": 255,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.324
+  },
+  {
+   "number": 256,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.201
+  },
+  {
+   "number": 257,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.1
+  },
+  {
+   "number": 258,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.956
+  },
+  {
+   "number": 259,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.856
+  },
+  {
+   "number": 260,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.733
+  },
+  {
+   "number": 261,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.598
+  },
+  {
+   "number": 262,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.486
+  },
+  {
+   "number": 263,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.352
+  },
+  {
+   "number": 264,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.238
+  },
+  {
+   "number": 265,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.118
+  },
+  {
+   "number": 266,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.109
+  },
+  {
+   "number": 267,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.133
+  },
+  {
+   "number": 268,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.089
+  },
+  {
+   "number": 269,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.132
+  },
+  {
+   "number": 270,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.12
+  },
+  {
+   "number": 271,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.128
+  },
+  {
+   "number": 272,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.115
+  },
+  {
+   "number": 273,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.122
+  },
+  {
+   "number": 274,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.117
+  },
+  {
+   "number": 275,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.133
+  },
+  {
+   "number": 276,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.118
+  },
+  {
+   "number": 277,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.135
+  },
+  {
+   "number": 278,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.135
+  },
+  {
+   "number": 279,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.142
+  },
+  {
+   "number": 280,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.131
+  },
+  {
+   "number": 281,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.13
+  },
+  {
+   "number": 282,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.13
+  },
+  {
+   "number": 283,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.137
+  },
+  {
+   "number": 284,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.134
+  },
+  {
+   "number": 285,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.126
+  },
+  {
+   "number": 286,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.1
+  },
+  {
+   "number": 287,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.122
+  },
+  {
+   "number": 288,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.142
+  },
+  {
+   "number": 289,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.134
+  },
+  {
+   "number": 290,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.139
+  },
+  {
+   "number": 291,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.131
+  },
+  {
+   "number": 292,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.129
+  },
+  {
+   "number": 293,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.145
+  },
+  {
+   "number": 294,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.118
+  },
+  {
+   "number": 295,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.122
+  },
+  {
+   "number": 296,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.104
+  },
+  {
+   "number": 297,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.131
+  },
+  {
+   "number": 298,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.119
+  },
+  {
+   "number": 299,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.137
+  },
+  {
+   "number": 300,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.123
+  },
+  {
+   "number": 301,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.11
+  },
+  {
+   "number": 302,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.42
+  },
+  {
+   "number": 303,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.33
+  },
+  {
+   "number": 304,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.234
+  },
+  {
+   "number": 305,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.132
+  },
+  {
+   "number": 306,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.255
+  },
+  {
+   "number": 307,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.13
+  },
+  {
+   "number": 308,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.018
+  },
+  {
+   "number": 309,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.309
+  },
+  {
+   "number": 310,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.183
+  },
+  {
+   "number": 311,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.082
+  },
+  {
+   "number": 312,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.953
+  },
+  {
+   "number": 313,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.247
+  },
+  {
+   "number": 314,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.124
+  },
+  {
+   "number": 315,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.241
+  },
+  {
+   "number": 316,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.117
+  },
+  {
+   "number": 317,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.388
+  },
+  {
+   "number": 318,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.263
+  },
+  {
+   "number": 319,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.542
+  },
+  {
+   "number": 320,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.417
+  },
+  {
+   "number": 321,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.695
+  },
+  {
+   "number": 322,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.294
+  },
+  {
+   "number": 323,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.187
+  },
+  {
+   "number": 324,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.077
+  },
+  {
+   "number": 325,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.963
+  },
+  {
+   "number": 326,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.847
+  },
+  {
+   "number": 327,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.734
+  },
+  {
+   "number": 328,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.606
+  },
+  {
+   "number": 329,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.501
+  },
+  {
+   "number": 330,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.387
+  },
+  {
+   "number": 331,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.244
+  },
+  {
+   "number": 332,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.129
+  },
+  {
+   "number": 333,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.003
+  },
+  {
+   "number": 334,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.892
+  },
+  {
+   "number": 335,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.771
+  },
+  {
+   "number": 336,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.655
+  },
+  {
+   "number": 337,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.539
+  },
+  {
+   "number": 338,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.415
+  },
+  {
+   "number": 339,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.294
+  },
+  {
+   "number": 340,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.17
+  },
+  {
+   "number": 341,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.051
+  },
+  {
+   "number": 342,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.153
+  },
+  {
+   "number": 343,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.131
+  },
+  {
+   "number": 344,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.134
+  },
+  {
+   "number": 345,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.136
+  },
+  {
+   "number": 346,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.135
+  },
+  {
+   "number": 347,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.148
+  },
+  {
+   "number": 348,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.121
+  },
+  {
+   "number": 349,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.135
+  },
+  {
+   "number": 350,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.136
+  },
+  {
+   "number": 351,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.127
+  },
+  {
+   "number": 352,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.104
+  },
+  {
+   "number": 353,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.113
+  },
+  {
+   "number": 354,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.129
+  },
+  {
+   "number": 355,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.14
+  },
+  {
+   "number": 356,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.13
+  },
+  {
+   "number": 357,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.144
+  },
+  {
+   "number": 358,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.127
+  },
+  {
+   "number": 359,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.113
+  },
+  {
+   "number": 360,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.126
+  },
+  {
+   "number": 361,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.144
+  },
+  {
+   "number": 362,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.118
+  },
+  {
+   "number": 363,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.134
+  },
+  {
+   "number": 364,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.138
+  },
+  {
+   "number": 365,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.148
+  },
+  {
+   "number": 366,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.136
+  },
+  {
+   "number": 367,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.14
+  },
+  {
+   "number": 368,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.143
+  },
+  {
+   "number": 369,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.135
+  },
+  {
+   "number": 370,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.146
+  },
+  {
+   "number": 371,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.144
+  },
+  {
+   "number": 372,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.109
+  },
+  {
+   "number": 373,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.151
+  },
+  {
+   "number": 374,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.153
+  },
+  {
+   "number": 375,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.154
+  },
+  {
+   "number": 376,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.158
+  },
+  {
+   "number": 377,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.484
+  },
+  {
+   "number": 378,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.401
+  },
+  {
+   "number": 379,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.298
+  },
+  {
+   "number": 380,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.206
+  },
+  {
+   "number": 381,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.096
+  },
+  {
+   "number": 382,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.967
+  },
+  {
+   "number": 383,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.859
+  },
+  {
+   "number": 384,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.754
+  },
+  {
+   "number": 385,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.631
+  },
+  {
+   "number": 386,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.531
+  },
+  {
+   "number": 387,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.408
+  },
+  {
+   "number": 388,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.525
+  },
+  {
+   "number": 389,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.441
+  },
+  {
+   "number": 390,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.299
+  },
+  {
+   "number": 391,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.176
+  },
+  {
+   "number": 392,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.449
+  },
+  {
+   "number": 393,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.327
+  },
+  {
+   "number": 394,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.078
+  },
+  {
+   "number": 395,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.09
+  },
+  {
+   "number": 396,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.963
+  },
+  {
+   "number": 397,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.233
+  },
+  {
+   "number": 398,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.111
+  },
+  {
+   "number": 399,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.059
+  },
+  {
+   "number": 400,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.969
+  },
+  {
+   "number": 401,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.896
+  },
+  {
+   "number": 402,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.786
+  },
+  {
+   "number": 403,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.612
+  },
+  {
+   "number": 404,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.546
+  },
+  {
+   "number": 405,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.424
+  },
+  {
+   "number": 406,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.266
+  },
+  {
+   "number": 407,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.187
+  },
+  {
+   "number": 408,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.021
+  },
+  {
+   "number": 409,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.942
+  },
+  {
+   "number": 410,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.818
+  },
+  {
+   "number": 411,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.654
+  },
+  {
+   "number": 412,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.572
+  },
+  {
+   "number": 413,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.41
+  },
+  {
+   "number": 414,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.324
+  },
+  {
+   "number": 415,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.203
+  },
+  {
+   "number": 416,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.079
+  },
+  {
+   "number": 417,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.147
+  },
+  {
+   "number": 418,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.157
+  },
+  {
+   "number": 419,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.14
+  },
+  {
+   "number": 420,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.173
+  },
+  {
+   "number": 421,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.149
+  },
+  {
+   "number": 422,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.112
+  },
+  {
+   "number": 423,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.144
+  },
+  {
+   "number": 424,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.155
+  },
+  {
+   "number": 425,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.122
+  },
+  {
+   "number": 426,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.166
+  },
+  {
+   "number": 427,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.159
+  },
+  {
+   "number": 428,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.157
+  },
+  {
+   "number": 429,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.16
+  },
+  {
+   "number": 430,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.172
+  },
+  {
+   "number": 431,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.168
+  },
+  {
+   "number": 432,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.163
+  },
+  {
+   "number": 433,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.151
+  },
+  {
+   "number": 434,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.161
+  },
+  {
+   "number": 435,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.155
+  },
+  {
+   "number": 436,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.155
+  },
+  {
+   "number": 437,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.17
+  },
+  {
+   "number": 438,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.121
+  },
+  {
+   "number": 439,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.142
+  },
+  {
+   "number": 440,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.1
+  },
+  {
+   "number": 441,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.136
+  },
+  {
+   "number": 442,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.164
+  },
+  {
+   "number": 443,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.142
+  },
+  {
+   "number": 444,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.161
+  },
+  {
+   "number": 445,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.151
+  },
+  {
+   "number": 446,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.162
+  },
+  {
+   "number": 447,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.165
+  },
+  {
+   "number": 448,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.133
+  },
+  {
+   "number": 449,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.163
+  },
+  {
+   "number": 450,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 2.275
+  },
+  {
+   "number": 451,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.15
+  },
+  {
+   "number": 452,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.156
+  },
+  {
+   "number": 453,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.479
+  },
+  {
+   "number": 454,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.392
+  },
+  {
+   "number": 455,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.29
+  },
+  {
+   "number": 456,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.407
+  },
+  {
+   "number": 457,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.342
+  },
+  {
+   "number": 458,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.198
+  },
+  {
+   "number": 459,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.463
+  },
+  {
+   "number": 460,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.366
+  },
+  {
+   "number": 461,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.235
+  },
+  {
+   "number": 462,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.526
+  },
+  {
+   "number": 463,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.412
+  },
+  {
+   "number": 464,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.52
+  },
+  {
+   "number": 465,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.396
+  },
+  {
+   "number": 466,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.676
+  },
+  {
+   "number": 467,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.549
+  },
+  {
+   "number": 468,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.833
+  },
+  {
+   "number": 469,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.707
+  },
+  {
+   "number": 470,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.994
+  },
+  {
+   "number": 471,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.87
+  },
+  {
+   "number": 472,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 10.14
+  },
+  {
+   "number": 473,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.196
+  },
+  {
+   "number": 474,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.096
+  },
+  {
+   "number": 475,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.991
+  },
+  {
+   "number": 476,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.89
+  },
+  {
+   "number": 477,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.775
+  },
+  {
+   "number": 478,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.648
+  },
+  {
+   "number": 479,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.518
+  },
+  {
+   "number": 480,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.435
+  },
+  {
+   "number": 481,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.318
+  },
+  {
+   "number": 482,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.16
+  },
+  {
+   "number": 483,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.087
+  },
+  {
+   "number": 484,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.951
+  },
+  {
+   "number": 485,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.838
+  },
+  {
+   "number": 486,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.7
+  },
+  {
+   "number": 487,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.59
+  },
+  {
+   "number": 488,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.452
+  },
+  {
+   "number": 489,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.323
+  },
+  {
+   "number": 490,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.2
+  },
+  {
+   "number": 491,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.099
+  },
+  {
+   "number": 492,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 4.975
+  },
+  {
+   "number": 493,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.156
+  },
+  {
+   "number": 494,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.188
+  },
+  {
+   "number": 495,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.147
+  },
+  {
+   "number": 496,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.163
+  },
+  {
+   "number": 497,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.157
+  },
+  {
+   "number": 498,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.153
+  },
+  {
+   "number": 499,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.155
+  },
+  {
+   "number": 500,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.11
+  },
+  {
+   "number": 501,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.161
+  },
+  {
+   "number": 502,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.172
+  },
+  {
+   "number": 503,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.156
+  },
+  {
+   "number": 504,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.165
+  },
+  {
+   "number": 505,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.123
+  },
+  {
+   "number": 506,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.106
+  },
+  {
+   "number": 507,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.165
+  },
+  {
+   "number": 508,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.148
+  },
+  {
+   "number": 509,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.162
+  },
+  {
+   "number": 510,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.171
+  },
+  {
+   "number": 511,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.14
+  },
+  {
+   "number": 512,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.143
+  },
+  {
+   "number": 513,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.173
+  },
+  {
+   "number": 514,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.149
+  },
+  {
+   "number": 515,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.165
+  },
+  {
+   "number": 516,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.164
+  },
+  {
+   "number": 517,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.158
+  },
+  {
+   "number": 518,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.178
+  },
+  {
+   "number": 519,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.15
+  },
+  {
+   "number": 520,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.166
+  },
+  {
+   "number": 521,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.165
+  },
+  {
+   "number": 522,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.166
+  },
+  {
+   "number": 523,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.164
+  },
+  {
+   "number": 524,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.158
+  },
+  {
+   "number": 525,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.131
+  },
+  {
+   "number": 526,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.172
+  },
+  {
+   "number": 527,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.161
+  },
+  {
+   "number": 528,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.528
+  },
+  {
+   "number": 529,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.444
+  },
+  {
+   "number": 530,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.339
+  },
+  {
+   "number": 531,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.235
+  },
+  {
+   "number": 532,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.131
+  },
+  {
+   "number": 533,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 9.01
+  },
+  {
+   "number": 534,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.899
+  },
+  {
+   "number": 535,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.805
+  },
+  {
+   "number": 536,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.666
+  },
+  {
+   "number": 537,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.511
+  },
+  {
+   "number": 538,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.448
+  },
+  {
+   "number": 539,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.32
+  },
+  {
+   "number": 540,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.228
+  },
+  {
+   "number": 541,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 8.086
+  },
+  {
+   "number": 542,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.947
+  },
+  {
+   "number": 543,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.873
+  },
+  {
+   "number": 544,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.753
+  },
+  {
+   "number": 545,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.09
+  },
+  {
+   "number": 546,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.517
+  },
+  {
+   "number": 547,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.374
+  },
+  {
+   "number": 548,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.966
+  },
+  {
+   "number": 549,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.167
+  },
+  {
+   "number": 550,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 7.04
+  },
+  {
+   "number": 551,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.816
+  },
+  {
+   "number": 552,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.725
+  },
+  {
+   "number": 553,
+   "status": 200,
+   "served_by": "original",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.688
+  },
+  {
+   "number": 554,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.473
+  },
+  {
+   "number": 555,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.38
+  },
+  {
+   "number": 556,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.263
+  },
+  {
+   "number": 557,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.142
+  },
+  {
+   "number": 558,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 6.034
+  },
+  {
+   "number": 559,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.917
+  },
+  {
+   "number": 560,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.8
+  },
+  {
+   "number": 561,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.669
+  },
+  {
+   "number": 562,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.56
+  },
+  {
+   "number": 563,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.418
+  },
+  {
+   "number": 564,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.315
+  },
+  {
+   "number": 565,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.193
+  },
+  {
+   "number": 566,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 5.054
+  },
+  {
+   "number": 567,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 4.932
+  },
+  {
+   "number": 568,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.172
+  },
+  {
+   "number": 569,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.165
+  },
+  {
+   "number": 570,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.179
+  },
+  {
+   "number": 571,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.179
+  },
+  {
+   "number": 572,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.172
+  },
+  {
+   "number": 573,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.177
+  },
+  {
+   "number": 574,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.158
+  },
+  {
+   "number": 575,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.153
+  },
+  {
+   "number": 576,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.166
+  },
+  {
+   "number": 577,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.133
+  },
+  {
+   "number": 578,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.189
+  },
+  {
+   "number": 579,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.132
+  },
+  {
+   "number": 580,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.142
+  },
+  {
+   "number": 581,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.108
+  },
+  {
+   "number": 582,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.184
+  },
+  {
+   "number": 583,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.17
+  },
+  {
+   "number": 584,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.174
+  },
+  {
+   "number": 585,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.167
+  },
+  {
+   "number": 586,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.127
+  },
+  {
+   "number": 587,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.171
+  },
+  {
+   "number": 588,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 3.073
+  },
+  {
+   "number": 589,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.16
+  },
+  {
+   "number": 590,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.176
+  },
+  {
+   "number": 591,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.163
+  },
+  {
+   "number": 592,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.182
+  },
+  {
+   "number": 593,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.167
+  },
+  {
+   "number": 594,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.106
+  },
+  {
+   "number": 595,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.151
+  },
+  {
+   "number": 596,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.18
+  },
+  {
+   "number": 597,
+   "status": 200,
+   "served_by": "awq",
+   "prompt_tokens": 1029,
+   "completion_tokens": 256,
+   "seconds": 2.456
+  },
+  {
+   "number": 598,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.104
+  },
+  {
+   "number": 599,
+   "status": 503,
+   "served_by": null,
+   "error": "{\"error\":{\"message\":\"litellm.ServiceUnavailableError: ServiceUnavailableError: Hosted_vllmException - The engine is currently busy and cannot accept new requests. Please try again later or on a different instance.\\n\\nLiteLLM: model group 'qwen' failed with the error above. Fallback to qwen-awq also ",
+   "seconds": 0.177
+  }
+ ]
+}
