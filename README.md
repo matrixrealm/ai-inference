@@ -150,6 +150,7 @@ KEDA asked for a second vLLM pod, and the scheduler could not place it:
 - [macOS runbook](docs/runbook-macos.md): the commands you type on a MacBook, with the problems hit and how each was fixed.
 - [When one GPU is not enough](docs/blog-when-one-gpu-is-not-enough.md): queue limits, AWQ and a second GPU under a rush of requests.
 - [Benchmark results](bench/results.md): the table above, with limits.
+- [GPU test records](tests/README.md): commands, reasons, outputs and results of the burst, quality, two-GPU and routing tests.
 
 ## Cost control
 
