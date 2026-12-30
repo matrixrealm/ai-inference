@@ -150,7 +150,11 @@ KEDA asked for a second vLLM pod, and the scheduler could not place it:
 - [macOS runbook](docs/runbook-macos.md): the commands you type on a MacBook, with the problems hit and how each was fixed.
 - [When one GPU is not enough](docs/blog-when-one-gpu-is-not-enough.md): queue limits, AWQ and a second GPU under a rush of requests.
 - [Benchmark results](bench/results.md): the table above, with limits.
-- [GPU test records](tests/README.md): commands, reasons, outputs and results of the burst, quality, two-GPU and routing tests.
+- [GPU test records](tests/README.md): commands, reasons, outputs and results of four tests:
+  - [Test 1, burst on one GPU](tests/01-burst/README.md): what to do when a rush of requests arrives and you cannot add a GPU. Compares no limit with a queue limit, on the original and the AWQ model.
+  - [Test 2, answer quality](tests/02-quality/README.md): whether the smaller AWQ model still answers well enough, using side-by-side prompts and the GSM8K maths benchmark.
+  - [Test 3, one GPU against two](tests/03-two-gpu/README.md): how many more requests are answered in time with a second GPU.
+  - [Test 4, AWQ overflow routing](tests/04-routing/README.md): whether sending refused requests to AWQ through LiteLLM helps, keeping the original model for everyone else.
 
 ## Cost control
 
