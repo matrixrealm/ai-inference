@@ -34,7 +34,7 @@ One folder per test, each with its commands and results. Tests keep their number
 
 | Test | Question | GPUs | Status | Result |
 | --- | --- | --- | --- | --- |
-| 6. Prefix caching | How much time does a shared prompt start save, and what breaks it? | 1 | 💡 Planned | |
+| 6. [Prefix caching](06-prefix-caching/README.md) | How much time does a shared prompt start save, and what breaks it? | 1 | 📝 Ready | |
 | 9. KV cache offload | Does CPU memory help users who come back to a long conversation? | 1 | 💡 Planned | |
 
 ### 🎯 E. Quality: are the answers still good?
@@ -49,7 +49,7 @@ Test 5 also measures GSM8K. Tests 8, 10 and 11 should check their answers too: f
 
 | Test | Question | GPUs | Status | Result |
 | --- | --- | --- | --- | --- |
-| 8. Speculative decoding | At how many users does it stop helping? | 1 | 💡 Planned | |
+| 8. [Speculative decoding](08-speculative-decoding/README.md) | At how many users does it stop helping? | 1 | 📝 Ready | |
 | 10. vLLM or SGLang | Which suits this workload, with equal cache memory? | 1 | 💡 Planned | |
 | 11. JSON output | What does a guaranteed format cost? | 1 | 💡 Planned | |
 
@@ -59,7 +59,7 @@ Grouped by rental, so a two-GPU machine is not paid for while one GPU sits idle.
 
 | Rental | GPUs | Tests, in order | Why |
 | --- | --- | --- | --- |
-| 1 | One | 6, 8 | Simple settings on the model already in use. Test 7 needs what 6 teaches |
+| 1 | One | 6, 8 | Written and ready. Simple settings on the model already in use. Test 7 needs what 6 teaches |
 | 2 | Two | 5, 12, 7, 13 | Everything that needs two GPUs. Test 5 is already written |
 | 3 | One | 9, 10, 11 | Useful, less urgent |
 
@@ -71,9 +71,7 @@ Options are from the current vLLM documentation; check them with `vllm serve --h
 
 | # | How | Measure |
 | --- | --- | --- |
-| 6 | Same 2,000-token start for all (`vllm bench serve --random-prefix-len 2000`), with `--enable-prefix-caching` and `--disable-prefix-caching`; then a date at the top | First token, hit rate |
 | 7 | Conversations of several turns, both routers | First token P99, hit rate per copy |
-| 8 | `--speculative-config '{"method":"ngram","num_speculative_tokens":5,"prompt_lookup_max":4}'`, chat and code editing, 1 to 64 people | Tokens/s per person and in total |
 | 9 | `--kv-offloading-size`, fill the cache, then return to old conversations | First token on return |
 | 10 | Same model, prompts and KV cache size in both engines | First token, tokens/s at 1, 8, 32 and 64 people |
 | 11 | Same questions with and without a schema | Valid answers, tokens/s |

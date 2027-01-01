@@ -67,9 +67,9 @@ Measured on one RTX 3090 (24 GB) at $0.378 per hour, 200 requests per run, 512 t
 | 📊 **Capacity** | How much can one GPU take? | 2 of 2 | ✅ Done |
 | 🔀 **Scaling out** | Do more copies help, and who gets which request? | 3 of 5 | 🔄 In progress |
 | 🧩 **Splitting** | Can several GPUs share one model? | 0 of 2 | 📝 One ready to run |
-| 💾 **Caching** | Can the server avoid doing work twice? | 0 of 2 | 💡 Planned |
+| 💾 **Caching** | Can the server avoid doing work twice? | 0 of 2 | 📝 One ready to run |
 | 🎯 **Quality** | Are the answers still good? | 1 of 1 | ✅ Done |
-| ⚙️ **Engine and output** | Is there a better way to produce tokens? | 0 of 3 | 💡 Planned |
+| ⚙️ **Engine and output** | Is there a better way to produce tokens? | 0 of 3 | 📝 One ready to run |
 
 Test status: ✅ done, 📝 written but not run, 💡 planned, not written yet.
 
@@ -84,10 +84,10 @@ Test status: ✅ done, 📝 written but not run, 💡 planned, not written yet.
 | 🔀 | 13. Autoscaling with a free GPU | 2 | 💡 | How long until the second copy helps? |
 | 🧩 | 5. [Qwen4 on two GPUs](tests/05-qwen4-two-gpu/README.md) | 2 | 📝 | Can one larger model beat two copies of a small one? |
 | 🧩 | 12. Three ways to use two GPUs | 2 | 💡 | Copies, tensor parallel or pipeline parallel? |
-| 💾 | 6. Prefix caching | 1 | 💡 | What does a shared prompt start save? |
+| 💾 | 6. [Prefix caching](tests/06-prefix-caching/README.md) | 1 | 📝 | What does a shared prompt start save? |
 | 💾 | 9. KV cache offload | 1 | 💡 | Does CPU memory help returning users? |
 | 🎯 | 2. [Original against AWQ](tests/02-quality/README.md) | 1 | ✅ | GSM8K maths score: 84.9% original, 83.4% AWQ |
-| ⚙️ | 8. Speculative decoding | 1 | 💡 | At how many users does it stop helping? |
+| ⚙️ | 8. [Speculative decoding](tests/08-speculative-decoding/README.md) | 1 | 📝 | At how many users does it stop helping? |
 | ⚙️ | 10. vLLM or SGLang | 1 | 💡 | Which suits this workload? |
 | ⚙️ | 11. JSON output | 1 | 💡 | What does a guaranteed format cost? |
 

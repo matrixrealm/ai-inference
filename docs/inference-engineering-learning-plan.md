@@ -2,7 +2,7 @@
 
 Modules 9 to 16, continuing the [distributed inference plan](distributed-inference-learning-plan.md) (modules 1 to 8). That plan covers how GPUs share a model. This one covers what companies ask about next: batching, caching, faster decoding, engines, cost and interviews.
 
-Researched on 2026-12-31. The labs run on a laptop with plain Python. The GPU tests are proposals and **have not been run**.
+Researched on 2026-12-31. The labs run on a laptop with plain Python. The GPU tests **have not been run**.
 
 ## What the research showed
 
@@ -221,7 +221,7 @@ Most articles and posts repeat the same few ideas. In rough order of what to try
 
 ## GPU tests for these modules
 
-All tests, done and planned, are sorted by category in [tests/README.md](../tests/README.md), with the running order and settings. The ones for this plan are 6 to 11. **None has been run, and their files are not written yet.**
+All tests, done and planned, are sorted by category in [tests/README.md](../tests/README.md), with the running order and settings. The ones for this plan are 6 to 11. **None has been run.** [Test 6](../tests/06-prefix-caching/README.md) and [Test 8](../tests/08-speculative-decoding/README.md) are written; the others are not.
 
 **Start with Test 6, prefix caching.** It mostly changes one setting and is an open item in [bench/results.md](../bench/results.md). The results so far used random prompts that could not be cached.
 
