@@ -73,23 +73,23 @@ Measured on one RTX 3090 (24 GB) at $0.378 per hour, 200 requests per run, 512 t
 
 Test status: ✅ done, 📝 written but not run, 💡 planned, not written yet.
 
-| | Test | GPUs | Status | Result or question |
+| Category | Test | GPUs | Status | Result or question |
 | --- | --- | --- | --- | --- |
-| 📊 | [Baseline](bench/results.md) | 1 | ✅ | Safe at about 4 requests per second, behind at 8 |
-| 📊 | 1. [Burst](tests/01-burst/README.md) | 1 | ✅ | A queue limit of 80 raised answers in time from 23 to 87 of 600; with AWQ, 110 |
-| 🔀 | [Autoscaling check](docs/runbook-macos.md) (step 10) | 1 | ✅ | KEDA asked for a second copy; with one GPU it stayed `Pending` |
-| 🔀 | 3. [One GPU against two](tests/03-two-gpu/README.md) | 2 | ✅ | In a rush, answers in time rose from 3.7% to 8.8% |
-| 🔀 | 4. [AWQ overflow routing](tests/04-routing/README.md) | 2 | ✅ | 99.8% in time against 88.0% at 4 requests per second, mostly from the retry |
-| 🔀 | 7. Cache-aware routing | 2 | 💡 | Does it beat round robin? |
-| 🔀 | 13. Autoscaling with a free GPU | 2 | 💡 | How long until the second copy helps? |
-| 🧩 | 5. [Qwen4 on two GPUs](tests/05-qwen4-two-gpu/README.md) | 2 | 📝 | Can one larger model beat two copies of a small one? |
-| 🧩 | 12. Three ways to use two GPUs | 2 | 💡 | Copies, tensor parallel or pipeline parallel? |
-| 💾 | 6. [Prefix caching](tests/06-prefix-caching/README.md) | 1 | 📝 | What does a shared prompt start save? |
-| 💾 | 9. KV cache offload | 1 | 💡 | Does CPU memory help returning users? |
-| 🎯 | 2. [Original against AWQ](tests/02-quality/README.md) | 1 | ✅ | GSM8K maths score: 84.9% original, 83.4% AWQ |
-| ⚙️ | 8. [Speculative decoding](tests/08-speculative-decoding/README.md) | 1 | 📝 | At how many users does it stop helping? |
-| ⚙️ | 10. vLLM or SGLang | 1 | 💡 | Which suits this workload? |
-| ⚙️ | 11. JSON output | 1 | 💡 | What does a guaranteed format cost? |
+| 📊 Capacity | [Baseline](bench/results.md) | 1 | ✅ Done | Safe at about 4 requests per second, behind at 8 |
+| 📊 Capacity | 1. [Burst](tests/01-burst/README.md) | 1 | ✅ Done | A queue limit of 80 raised answers in time from 23 to 87 of 600; with AWQ, 110 |
+| 🔀 Scaling out | [Autoscaling check](docs/runbook-macos.md) (step 10) | 1 | ✅ Done | KEDA asked for a second copy; with one GPU it stayed `Pending` |
+| 🔀 Scaling out | 3. [One GPU against two](tests/03-two-gpu/README.md) | 2 | ✅ Done | In a rush, answers in time rose from 3.7% to 8.8% |
+| 🔀 Scaling out | 4. [AWQ overflow routing](tests/04-routing/README.md) | 2 | ✅ Done | 99.8% in time against 88.0% at 4 requests per second, mostly from the retry |
+| 🔀 Scaling out | 7. Cache-aware routing | 2 | 💡 Planned | Does it beat round robin? |
+| 🔀 Scaling out | 13. Autoscaling with a free GPU | 2 | 💡 Planned | How long until the second copy helps? |
+| 🧩 Splitting | 5. [Qwen4 on two GPUs](tests/05-qwen4-two-gpu/README.md) | 2 | 📝 Ready | Can one larger model beat two copies of a small one? |
+| 🧩 Splitting | 12. Three ways to use two GPUs | 2 | 💡 Planned | Copies, tensor parallel or pipeline parallel? |
+| 💾 Caching | 6. [Prefix caching](tests/06-prefix-caching/README.md) | 1 | 📝 Ready | What does a shared prompt start save? |
+| 💾 Caching | 9. KV cache offload | 1 | 💡 Planned | Does CPU memory help returning users? |
+| 🎯 Quality | 2. [Original against AWQ](tests/02-quality/README.md) | 1 | ✅ Done | GSM8K maths score: 84.9% original, 83.4% AWQ |
+| ⚙️ Engine and output | 8. [Speculative decoding](tests/08-speculative-decoding/README.md) | 1 | 📝 Ready | At how many users does it stop helping? |
+| ⚙️ Engine and output | 10. vLLM or SGLang | 1 | 💡 Planned | Which suits this workload? |
+| ⚙️ Engine and output | 11. JSON output | 1 | 💡 Planned | What does a guaranteed format cost? |
 
 Next: tests 6 and 8 on one GPU, then 5, 12, 7 and 13 on two, then 9, 10 and 11. Settings and reasons: [tests/README.md](tests/README.md).
 
