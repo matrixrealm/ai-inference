@@ -1,13 +1,84 @@
 # GPU tests
 
-One folder per test, each with its commands and results.
+One folder per test, each with its commands and results. Tests keep their numbers, so the categories below are not in number order.
 
-| # | Test | Question | GPUs | Status |
+**Status:** ✅ Done = run and recorded. 📝 Ready = written, not run. 💡 Planned = commands and files not written yet.
+
+## Tests by category
+
+### 📊 A. Capacity: how much can one GPU take?
+
+| Test | Question | GPUs | Status | Result |
 | --- | --- | --- | --- | --- |
-| 1 | [Burst](01-burst/README.md) | What happens in a rush, with and without a queue limit, on each model? | 1 | Done (limits 20 and 80) |
-| 2 | [Quality](02-quality/README.md) | How much worse are AWQ answers? | 1 | Done (8 prompts, 30 harder ones, GSM8K) |
-| 3 | [One GPU against two](03-two-gpu/README.md) | Does a second GPU double what is answered in time? | 2 | Done |
-| 4 | [AWQ routing](04-routing/README.md) | Does overflow to AWQ help, and up to what load? | 2 | Done |
+| [Baseline](../bench/results.md) | At what rate does the server fall behind? | 1 | ✅ Done | Safe at about 4 requests/s; behind at 8 |
+| 1. [Burst](01-burst/README.md) | What helps in a rush: a queue limit, or a smaller model? | 1 | ✅ Done | A limit of 80 raised answers in time from 23 to 87 of 600; AWQ reached 110 |
+
+### 🔀 B. Scaling out: more copies, and who gets which request
+
+| Test | Question | GPUs | Status | Result |
+| --- | --- | --- | --- | --- |
+| [Autoscaling check](../docs/runbook-macos.md) (step 10) | Does a queue trigger a second copy? | 1 | ✅ Done | Yes, but it stayed `Pending`: no second GPU |
+| 3. [One GPU against two](03-two-gpu/README.md) | Does a second GPU double what is answered in time? | 2 | ✅ Done | 3.7% to 8.8% in a rush, still far too few |
+| 4. [AWQ routing](04-routing/README.md) | Does overflow to AWQ help, and up to what load? | 2 | ✅ Done | Yes: 99.8% against 88.0% at 4 requests/s, mostly from the retry |
+| 7. Cache-aware routing | Does it beat round robin on two copies? | 2 | 💡 Planned | |
+| 13. Autoscaling with a free GPU | How long until the second copy takes requests, and what happens meanwhile? | 2 | 💡 Planned | |
+
+### 🧩 C. Splitting: one model across several GPUs
+
+| Test | Question | GPUs | Status | Result |
+| --- | --- | --- | --- | --- |
+| 5. [Qwen4 on two GPUs](05-qwen4-two-gpu/README.md) | Can one larger model, split across two GPUs, beat two copies of a small one? | 2 | 📝 Ready | |
+| 12. Three ways to use two GPUs | Same small model: copies, tensor parallel or pipeline parallel? | 2 | 💡 Planned | |
+
+### 💾 D. Caching: not doing the same work twice
+
+| Test | Question | GPUs | Status | Result |
+| --- | --- | --- | --- | --- |
+| 6. Prefix caching | How much time does a shared prompt start save, and what breaks it? | 1 | 💡 Planned | |
+| 9. KV cache offload | Does CPU memory help users who come back to a long conversation? | 1 | 💡 Planned | |
+
+### 🎯 E. Quality: are the answers still good?
+
+| Test | Question | GPUs | Status | Result |
+| --- | --- | --- | --- | --- |
+| 2. [Quality](02-quality/README.md) | How much worse are AWQ answers? | 1 | ✅ Done | GSM8K 84.9% original, 83.4% AWQ |
+
+Test 5 also measures GSM8K. Tests 8, 10 and 11 should check their answers too: faster but worse is not a gain.
+
+### ⚙️ F. Engine and output: a different way to produce tokens
+
+| Test | Question | GPUs | Status | Result |
+| --- | --- | --- | --- | --- |
+| 8. Speculative decoding | At how many users does it stop helping? | 1 | 💡 Planned | |
+| 10. vLLM or SGLang | Which suits this workload, with equal cache memory? | 1 | 💡 Planned | |
+| 11. JSON output | What does a guaranteed format cost? | 1 | 💡 Planned | |
+
+## Order for the remaining tests
+
+Grouped by rental, so a two-GPU machine is not paid for while one GPU sits idle. Last prices paid: $0.378/hr for one RTX 3090, $0.638/hr for two.
+
+| Rental | GPUs | Tests, in order | Why |
+| --- | --- | --- | --- |
+| 1 | One | 6, 8 | Simple settings on the model already in use. Test 7 needs what 6 teaches |
+| 2 | Two | 5, 12, 7, 13 | Everything that needs two GPUs. Test 5 is already written |
+| 3 | One | 9, 10, 11 | Useful, less urgent |
+
+Before each rental: finish the matching module in the [distributed](../docs/distributed-inference-learning-plan.md) or [inference engineering](../docs/inference-engineering-learning-plan.md) plan, write the commands and files, and push them so the VM can fetch them.
+
+## How the planned tests would be run
+
+Options are from the current vLLM documentation; check them with `vllm serve --help`.
+
+| # | How | Measure |
+| --- | --- | --- |
+| 6 | Same 2,000-token start for all (`vllm bench serve --random-prefix-len 2000`), with `--enable-prefix-caching` and `--disable-prefix-caching`; then a date at the top | First token, hit rate |
+| 7 | Conversations of several turns, both routers | First token P99, hit rate per copy |
+| 8 | `--speculative-config '{"method":"ngram","num_speculative_tokens":5,"prompt_lookup_max":4}'`, chat and code editing, 1 to 64 people | Tokens/s per person and in total |
+| 9 | `--kv-offloading-size`, fill the cache, then return to old conversations | First token on return |
+| 10 | Same model, prompts and KV cache size in both engines | First token, tokens/s at 1, 8, 32 and 64 people |
+| 11 | Same questions with and without a schema | Valid answers, tokens/s |
+| 12 | Qwen2.5-7B as two copies, `--tensor-parallel-size=2`, `--pipeline-parallel-size=2` | One person's speed, then 4, 8, 12 and 16 requests/s |
+| 13 | KEDA with a second GPU free; model already downloaded, then not | Time to ready, requests late or lost meanwhile |
 
 `<VM_IP>` and `<PORT>` come from the provider's **Connect** button.
 

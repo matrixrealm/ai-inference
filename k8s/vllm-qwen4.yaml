@@ -1,0 +1,85 @@
+# Qwen4 35B A3B, one model split across two GPUs. Used by tests/05-qwen4-two-gpu.
+# Apply with: kubectl apply -f k8s/vllm-qwen4.yaml
+# Needs 2 free GPUs (24 GB each) and about 35 GB of free RAM on the machine:
+# part of this model (a 20 GB lookup table) stays in normal memory, not on the GPUs.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: qwen4-cache
+spec:
+  accessModes: [ReadWriteOnce]
+  resources:
+    requests:
+      storage: 130Gi               # 4-bit version 47 GB, 8-bit version 60 GB
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: vllm-qwen4
+  labels: {app: vllm-qwen4}
+spec:
+  replicas: 1
+  progressDeadlineSeconds: 3000    # the first start downloads 47 GB
+  strategy: {type: Recreate}
+  selector:
+    matchLabels: {app: vllm-qwen4}
+  template:
+    metadata:
+      labels: {app: vllm-qwen4}
+    spec:
+      enableServiceLinks: false
+      runtimeClassName: nvidia
+      containers:
+      - name: vllm
+        image: vllm/vllm-openai:v0.36.0        # first release with Qwen4
+        env:
+        - {name: VLLM_ENGINE_READY_TIMEOUT_S, value: "1800"}   # slow first start
+        args:
+        - --model=Avesed/Qwen4-35B-A3B-INT4-W4A16
+        # The model comes with Python code that vLLM runs. Pinning the exact
+        # version means it cannot change without us noticing.
+        - --trust-remote-code
+        - --revision=884221765326a0002c6137dab4b945c0fe9fc539
+        - --code-revision=884221765326a0002c6137dab4b945c0fe9fc539
+        - --tokenizer-revision=884221765326a0002c6137dab4b945c0fe9fc539
+        - --tensor-parallel-size=2             # split the model across 2 GPUs
+        - --max-model-len=32768
+        - --gpu-memory-utilization=0.90
+        - --enable-prefix-caching
+        - --language-model-only                # text only: skips the image part
+        - --max-num-queued-reqs=40             # same total as two pods with 20 each
+        - --enable-auto-tool-choice
+        - --tool-call-parser=qwen4
+        - --reasoning-parser=qwen4
+        # Speculative decoding, off at first. Step 6 of the test turns it on.
+        #MTP - '--speculative-config={"method":"mtp","num_speculative_tokens":2}'
+        ports:
+        - {name: http, containerPort: 8000}
+        resources:
+          limits:
+            nvidia.com/gpu: 2                  # both GPUs for this one pod
+        volumeMounts:
+        - {name: cache, mountPath: /root/.cache/huggingface}
+        - {name: shm, mountPath: /dev/shm}
+        startupProbe:
+          httpGet: {path: /health, port: 8000}
+          periodSeconds: 10
+          failureThreshold: 270                # up to 45 minutes
+        readinessProbe:
+          httpGet: {path: /health, port: 8000}
+          periodSeconds: 10
+      volumes:
+      - name: cache
+        persistentVolumeClaim: {claimName: qwen4-cache}
+      - name: shm
+        emptyDir: {medium: Memory, sizeLimit: 4Gi}   # the two GPU processes talk through this
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: vllm-qwen4
+  labels: {app: vllm-qwen4}
+spec:
+  selector: {app: vllm-qwen4}
+  ports:
+  - {name: http, port: 8000, targetPort: 8000}

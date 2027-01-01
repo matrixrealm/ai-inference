@@ -14,7 +14,7 @@
 ![GPU](https://img.shields.io/badge/GPU-RTX%203090-76B900?style=flat&logo=nvidia&logoColor=white)
 ![Monitoring](https://img.shields.io/badge/monitoring-Prometheus%20%2B%20Grafana-E6522C?style=flat&logo=prometheus&logoColor=white)
 
-[Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Screenshots](#screenshots) · [Docs](#documentation) · [Contributing](#contributing)
+[Quick start](#quick-start) · [Architecture](#architecture) · [Results](#results) · [Test plan](#test-plan) · [Screenshots](#screenshots) · [Docs](#documentation) · [Contributing](#contributing)
 
 <img src="docs/images/banner.png" alt="ai-inference: k3s, vLLM, NVIDIA GPU Operator, Prometheus and Grafana, and KEDA" width="900">
 
@@ -57,6 +57,41 @@ Measured on one RTX 3090 (24 GB) at $0.378 per hour, 200 requests per run, 512 t
 | 16 per s | 752 | 18.34 s | 142 ms | $0.14 |
 
 **Safe capacity is about 4 requests per second.** At 8 the server falls behind and the wait for a first token jumps. Details and limits: [bench/results.md](bench/results.md).
+
+## Test plan
+
+**6 of 15 tests are done.** They fall into six categories:
+
+| Category | Question | Progress | Status |
+| --- | --- | --- | --- |
+| 📊 **Capacity** | How much can one GPU take? | 2 of 2 | ✅ Done |
+| 🔀 **Scaling out** | Do more copies help, and who gets which request? | 3 of 5 | 🔄 In progress |
+| 🧩 **Splitting** | Can several GPUs share one model? | 0 of 2 | 📝 One ready to run |
+| 💾 **Caching** | Can the server avoid doing work twice? | 0 of 2 | 💡 Planned |
+| 🎯 **Quality** | Are the answers still good? | 1 of 1 | ✅ Done |
+| ⚙️ **Engine and output** | Is there a better way to produce tokens? | 0 of 3 | 💡 Planned |
+
+Test status: ✅ done, 📝 written but not run, 💡 planned, not written yet.
+
+| | Test | GPUs | Status | Result or question |
+| --- | --- | --- | --- | --- |
+| 📊 | [Baseline](bench/results.md) | 1 | ✅ | Safe at about 4 requests per second, behind at 8 |
+| 📊 | 1. [Burst](tests/01-burst/README.md) | 1 | ✅ | A queue limit of 80 raised answers in time from 23 to 87 of 600; with AWQ, 110 |
+| 🔀 | [Autoscaling check](docs/runbook-macos.md) (step 10) | 1 | ✅ | KEDA asked for a second copy; with one GPU it stayed `Pending` |
+| 🔀 | 3. [One GPU against two](tests/03-two-gpu/README.md) | 2 | ✅ | In a rush, answers in time rose from 3.7% to 8.8% |
+| 🔀 | 4. [AWQ overflow routing](tests/04-routing/README.md) | 2 | ✅ | 99.8% in time against 88.0% at 4 requests per second, mostly from the retry |
+| 🔀 | 7. Cache-aware routing | 2 | 💡 | Does it beat round robin? |
+| 🔀 | 13. Autoscaling with a free GPU | 2 | 💡 | How long until the second copy helps? |
+| 🧩 | 5. [Qwen4 on two GPUs](tests/05-qwen4-two-gpu/README.md) | 2 | 📝 | Can one larger model beat two copies of a small one? |
+| 🧩 | 12. Three ways to use two GPUs | 2 | 💡 | Copies, tensor parallel or pipeline parallel? |
+| 💾 | 6. Prefix caching | 1 | 💡 | What does a shared prompt start save? |
+| 💾 | 9. KV cache offload | 1 | 💡 | Does CPU memory help returning users? |
+| 🎯 | 2. [Original against AWQ](tests/02-quality/README.md) | 1 | ✅ | GSM8K maths score: 84.9% original, 83.4% AWQ |
+| ⚙️ | 8. Speculative decoding | 1 | 💡 | At how many users does it stop helping? |
+| ⚙️ | 10. vLLM or SGLang | 1 | 💡 | Which suits this workload? |
+| ⚙️ | 11. JSON output | 1 | 💡 | What does a guaranteed format cost? |
+
+Next: tests 6 and 8 on one GPU, then 5, 12, 7 and 13 on two, then 9, 10 and 11. Settings and reasons: [tests/README.md](tests/README.md).
 
 ## Requirements
 
@@ -149,12 +184,10 @@ KEDA asked for a second vLLM pod, and the scheduler could not place it:
 - [Step-by-step guide](docs/gpu-inference-on-kubernetes-guide.md): the original plan, from renting the VM to shutting it down.
 - [macOS runbook](docs/runbook-macos.md): the commands you type on a MacBook, with the problems hit and how each was fixed.
 - [When one GPU is not enough](docs/blog-when-one-gpu-is-not-enough.md): queue limits, AWQ and a second GPU under a rush of requests.
+- [Distributed inference learning plan](docs/distributed-inference-learning-plan.md): how GPUs share one model, with five labs that run on a laptop.
+- [Inference engineering learning plan](docs/inference-engineering-learning-plan.md): batching, caching, speculative decoding, engines, cost and interview practice, with five more labs.
 - [Benchmark results](bench/results.md): the table above, with limits.
-- [GPU test records](tests/README.md): commands, reasons, outputs and results of four tests:
-  - [Test 1, burst on one GPU](tests/01-burst/README.md): what to do when a rush of requests arrives and you cannot add a GPU. Compares no limit with a queue limit, on the original and the AWQ model.
-  - [Test 2, answer quality](tests/02-quality/README.md): whether the smaller AWQ model still answers well enough, using side-by-side prompts and the GSM8K maths benchmark.
-  - [Test 3, one GPU against two](tests/03-two-gpu/README.md): how many more requests are answered in time with a second GPU.
-  - [Test 4, AWQ overflow routing](tests/04-routing/README.md): whether sending refused requests to AWQ through LiteLLM helps, keeping the original model for everyone else.
+- [GPU test records](tests/README.md): commands, reasons, outputs and results. Overview: [test plan](#test-plan).
 
 ## Cost control
 

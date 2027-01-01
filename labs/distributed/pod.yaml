@@ -1,0 +1,23 @@
+# A pod with two GPUs for running the labs with NCCL. Stop vLLM first: it needs both GPUs.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: labs
+spec:
+  restartPolicy: Never
+  runtimeClassName: nvidia
+  containers:
+  - name: labs
+    image: vllm/vllm-openai:v0.36.0      # already on the machine, and has PyTorch
+    command: ["sleep", "infinity"]
+    env:
+    - {name: LAB_GPU, value: "1"}        # use the GPUs and NCCL
+    - {name: NCCL_DEBUG, value: "INFO"}  # NCCL prints how it connects the GPUs
+    resources:
+      limits:
+        nvidia.com/gpu: 2
+    volumeMounts:
+    - {name: shm, mountPath: /dev/shm}
+  volumes:
+  - name: shm
+    emptyDir: {medium: Memory, sizeLimit: 2Gi}
